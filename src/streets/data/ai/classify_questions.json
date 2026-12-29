@@ -1,0 +1,1855 @@
+{
+ "instructions": "Each key is a name taken from the streets of Pamplona, with the streets that use it.\nAnswer with a JSON object: {\"<key>\": {\"category\": ..., \"full_name\": ...}}.\n- category: person, saint, place, event or other (trades, objects, letters, ideas, groups, orders).\n- full_name: the complete name of the person, saint, place or event, to search for it in\n  Wikidata. Use null if there is nothing to look up or if you are not sure who or what it is.\nDo not guess: null is a good answer.",
+ "questions": {
+  "Barañain": [
+   "Acceso a Barañain",
+   "Puente de Barañain"
+  ],
+  "Aitzoaingo Zalduko kalea": [
+   "Aitzoaingo Zalduko kalea"
+  ],
+  "Aitzoaingo Zalduko poligonoa": [
+   "Aitzoaingo Zalduko poligonoa"
+  ],
+  "Antiguo Camino del Puente Miluze": [
+   "Antiguo Camino del Puente Miluze"
+  ],
+  "Antoniutti": [
+   "Antoniutti"
+  ],
+  "Argako Ibai-pasealekua": [
+   "Argako Ibai-pasealekua"
+  ],
+  "Aróstegui": [
+   "Avenida Aróstegui"
+  ],
+  "Baja Navarra": [
+   "Avenida Baja Navarra"
+  ],
+  "Barañáin": [
+   "Avenida de Barañáin"
+  ],
+  "Bayona": [
+   "Avenida de Bayona",
+   "Travesía Bayona"
+  ],
+  "Carlos III el Noble": [
+   "Avenida Carlos III el Noble"
+  ],
+  "Central": [
+   "Avenida Central"
+  ],
+  "Conde Oliveto": [
+   "Avenida Conde Oliveto"
+  ],
+  "Corella": [
+   "Avenida Corella"
+  ],
+  "Ejército": [
+   "Avenida del Ejército"
+  ],
+  "Erripagaña": [
+   "Avenida Erripagaña"
+  ],
+  "Galicia": [
+   "Avenida de Galicia"
+  ],
+  "Guipúzcoa": [
+   "Avenida de Guipúzcoa"
+  ],
+  "Juan Pablo II": [
+   "Avenida Juan Pablo II"
+  ],
+  "Lezkairu": [
+   "Avenida Lezkairu"
+  ],
+  "Marcelo Celayeta": [
+   "Avenida Marcelo Celayeta"
+  ],
+  "Mugartea": [
+   "Avenida Mugartea"
+  ],
+  "Navarra": [
+   "Avenida de Navarra"
+  ],
+  "Pamplona": [
+   "Avenida de Pamplona",
+   "Carretera Pamplona"
+  ],
+  "Pío XII": [
+   "Avenida Pío XII"
+  ],
+  "Roncesvalles": [
+   "Avenida Roncesvalles"
+  ],
+  "San Ignacio": [
+   "Avenida San Ignacio"
+  ],
+  "San Jorge": [
+   "Avenida de San Jorge",
+   "Pasarela de San Jorge",
+   "Puente de San Jorge"
+  ],
+  "Sancho el Fuerte": [
+   "Avenida Sancho el Fuerte"
+  ],
+  "Villava": [
+   "Avenida Villava"
+  ],
+  "Zaragoza": [
+   "Avenida de Zaragoza"
+  ],
+  "Portal Nuevo": [
+   "Bajada del Portal Nuevo"
+  ],
+  "Baluarte de Parma": [
+   "Baluarte de Parma"
+  ],
+  "Portalapea": [
+   "Belena Portalapea"
+  ],
+  "Iturrama": [
+   "Boulevard Iturrama",
+   "Calle Iturrama"
+  ],
+  "\"El Irati\"": [
+   "Calle \"El Irati\""
+  ],
+  "A": [
+   "Calle A"
+  ],
+  "Abaurrea Alta": [
+   "Calle Abaurrea Alta"
+  ],
+  "Abejeras": [
+   "Calle Abejeras"
+  ],
+  "Acella": [
+   "Calle Acella",
+   "Travesía Acella"
+  ],
+  "Adela Bazo": [
+   "Calle Adela Bazo"
+  ],
+  "Aguas": [
+   "Calle de las Aguas"
+  ],
+  "Aguilar": [
+   "Calle Aguilar"
+  ],
+  "Aibar": [
+   "Calle Aibar"
+  ],
+  "Aizagerria": [
+   "Calle Aizagerria"
+  ],
+  "Alberto Toca Echevarría": [
+   "Calle Alberto Toca Echevarría"
+  ],
+  "Alcachofa": [
+   "Calle de la Alcachofa"
+  ],
+  "Aldapa": [
+   "Calle Aldapa"
+  ],
+  "Alfonso el Batallador": [
+   "Calle Alfonso el Batallador"
+  ],
+  "Alhóndiga": [
+   "Calle Alhóndiga"
+  ],
+  "Amado Alonso": [
+   "Calle Amado Alonso"
+  ],
+  "Amaya": [
+   "Calle Amaya"
+  ],
+  "Amparo Toro": [
+   "Calle Amparo Toro"
+  ],
+  "Ana de Velasco": [
+   "Calle Ana de Velasco",
+   "Travesía Ana de Velasco"
+  ],
+  "Ángel Postigo": [
+   "Calle Ángel Postigo"
+  ],
+  "Ansoáin": [
+   "Calle Ansoáin"
+  ],
+  "Antonio Conejo Salguero": [
+   "Calle Antonio Conejo Salguero"
+  ],
+  "Aoiz": [
+   "Calle Aoiz"
+  ],
+  "Aralar": [
+   "Calle Aralar",
+   "Travesía Aralar"
+  ],
+  "Arbizu": [
+   "Calle Arbizu",
+   "Travesía Arbizu"
+  ],
+  "Arcadio María Larraona": [
+   "Calle Arcadio María Larraona",
+   "Travesía Arcadio María Larraona"
+  ],
+  "Los Arcos": [
+   "Calle Los Arcos"
+  ],
+  "Arguedas": [
+   "Calle Arguedas"
+  ],
+  "Arnalt de Larrasoaña": [
+   "Calle Arnalt de Larrasoaña"
+  ],
+  "Arrosadía": [
+   "Calle Arrosadía",
+   "Campus de Arrosadía"
+  ],
+  "Artajona": [
+   "Calle Artajona"
+  ],
+  "Arteta": [
+   "Calle Arteta"
+  ],
+  "Artica": [
+   "Calle Artica",
+   "Carretera Artica",
+   "Travesía Artica"
+  ],
+  "La Asunción": [
+   "Calle de La Asunción"
+  ],
+  "Atariandia": [
+   "Calle Atariandia"
+  ],
+  "Atenas": [
+   "Calle Atenas"
+  ],
+  "Aurora Gómez Urrutia": [
+   "Calle de Aurora Gómez Urrutia"
+  ],
+  "Ayecua": [
+   "Calle Ayecua"
+  ],
+  "Azoz": [
+   "Calle Azoz"
+  ],
+  "B": [
+   "Calle B"
+  ],
+  "Bardenas Reales": [
+   "Calle de las Bardenas Reales"
+  ],
+  "Barquilleros": [
+   "Calle Barquilleros"
+  ],
+  "Bartolomé de Carranza": [
+   "Calle Bartolomé de Carranza"
+  ],
+  "Beloso Alto": [
+   "Calle de Beloso Alto"
+  ],
+  "Beloso Bajo": [
+   "Calle Beloso Bajo",
+   "Pasarela de Beloso Bajo"
+  ],
+  "Benjamín de Tudela": [
+   "Calle Benjamín de Tudela"
+  ],
+  "Beriáin": [
+   "Calle Beriáin"
+  ],
+  "Bernardino Tirapu": [
+   "Calle Bernardino Tirapu",
+   "Travesía Bernardino Tirapu"
+  ],
+  "Berrioplano": [
+   "Calle Berrioplano"
+  ],
+  "Berriosuso": [
+   "Calle Berriosuso"
+  ],
+  "Berriozar": [
+   "Calle Berriozar"
+  ],
+  "Biurdana": [
+   "Calle Biurdana"
+  ],
+  "Las Blancas": [
+   "Calle Las Blancas"
+  ],
+  "Blas de Laserna": [
+   "Calle Blas de Laserna"
+  ],
+  "Borraja": [
+   "Calle de la Borraja"
+  ],
+  "Bosquecillo": [
+   "Calle del Bosquecillo"
+  ],
+  "Boticario Viñaburu": [
+   "Calle Boticario Viñaburu"
+  ],
+  "Buenaventura Íñiguez": [
+   "Calle Buenaventura Íñiguez"
+  ],
+  "C": [
+   "Calle C"
+  ],
+  "Calceteros": [
+   "Calle Calceteros"
+  ],
+  "Calderería": [
+   "Calle Calderería"
+  ],
+  "Campana": [
+   "Calle Campana"
+  ],
+  "Campos": [
+   "Calle los Campos"
+  ],
+  "Canal": [
+   "Calle Canal"
+  ],
+  "Capuchinos": [
+   "Calle Capuchinos"
+  ],
+  "Cardo": [
+   "Calle del Cardo"
+  ],
+  "Carlos Sanz Biurrun": [
+   "Calle Carlos Sanz Biurrun"
+  ],
+  "Carmen": [
+   "Calle del Carmen"
+  ],
+  "Carmen Baroja Nessi": [
+   "Calle Carmen Baroja Nessi"
+  ],
+  "Cascante": [
+   "Calle Cascante"
+  ],
+  "Cáseda": [
+   "Calle Cáseda"
+  ],
+  "Castillo de Maya": [
+   "Calle Castillo de Maya"
+  ],
+  "Cataluña": [
+   "Calle Cataluña"
+  ],
+  "Cendeas": [
+   "Calle Cendeas"
+  ],
+  "Chapitela": [
+   "Calle Chapitela"
+  ],
+  "Cildoz": [
+   "Calle Cildoz"
+  ],
+  "Cintruénigo": [
+   "Calle Cintruénigo"
+  ],
+  "Cipriano Olaso": [
+   "Calle Cipriano Olaso"
+  ],
+  "Ciudad de Sueca": [
+   "Calle Ciudad de Sueca"
+  ],
+  "Ciudadela": [
+   "Calle Ciudadela"
+  ],
+  "Colina Santa Lucía": [
+   "Calle Colina Santa Lucía"
+  ],
+  "Comedias": [
+   "Calle Comedias"
+  ],
+  "Compañía": [
+   "Calle Compañía",
+   "Plaza de la Compañía"
+  ],
+  "Concepción Benítez": [
+   "Calle Concepción Benítez",
+   "Travesía Concepción Benítez"
+  ],
+  "Copenhague": [
+   "Calle Copenhague"
+  ],
+  "Cordovilla": [
+   "Calle Cordovilla",
+   "Carretera de Cordovilla"
+  ],
+  "Cortes de Navarra": [
+   "Calle de las Cortes de Navarra"
+  ],
+  "Cruz de Barkazio": [
+   "Calle Cruz de Barkazio"
+  ],
+  "Cruz Roja": [
+   "Calle Cruz Roja"
+  ],
+  "Cuenca de Pamplona": [
+   "Calle Cuenca de Pamplona"
+  ],
+  "Curia": [
+   "Calle Curia"
+  ],
+  "D": [
+   "Calle D"
+  ],
+  "Dámaso Zabalza": [
+   "Calle Dámaso Zabalza"
+  ],
+  "Descalzos": [
+   "Calle Descalzos"
+  ],
+  "Diego Salvá": [
+   "Calle Diego Salvá"
+  ],
+  "Doctor Alexander Fleming": [
+   "Calle del Doctor Alexander Fleming"
+  ],
+  "Doctor Anselmo Goñi": [
+   "Calle Doctor Anselmo Goñi"
+  ],
+  "Doctor Galán": [
+   "Calle Doctor Galán"
+  ],
+  "Doctor Gortari": [
+   "Calle del Doctor Gortari"
+  ],
+  "Doctor Huarte": [
+   "Calle Doctor Huarte"
+  ],
+  "Doctor Húder": [
+   "Calle del Doctor Húder"
+  ],
+  "Doctor Irigaray": [
+   "Calle Doctor Irigaray"
+  ],
+  "Doctor Joaquín Canalejo": [
+   "Calle del Doctor Joaquín Canalejo"
+  ],
+  "Doctor José Alfonso": [
+   "Calle Doctor José Alfonso"
+  ],
+  "Doctor Juaristi": [
+   "Calle Doctor Juaristi"
+  ],
+  "Doctor Labayen": [
+   "Calle Doctor Labayen"
+  ],
+  "Doctor Landa": [
+   "Calle Doctor Landa"
+  ],
+  "Doctor López-Sanz": [
+   "Calle Doctor López-Sanz"
+  ],
+  "Doctor Lucea": [
+   "Calle Doctor Lucea"
+  ],
+  "Doctor Reparaz": [
+   "Calle Doctor Reparaz"
+  ],
+  "Doctor Salva": [
+   "Calle Doctor Salva"
+  ],
+  "Doctor San Martín": [
+   "Calle Doctor San Martín"
+  ],
+  "Doctor Simón Blasco": [
+   "Calle Doctor Simón Blasco"
+  ],
+  "Doctor Simonena": [
+   "Calle Doctor Simonena"
+  ],
+  "Doctora Áriz": [
+   "Calle Doctora Áriz"
+  ],
+  "Dora Serrano Serrano": [
+   "Calle Dora Serrano Serrano"
+  ],
+  "Dormitalería": [
+   "Calle Dormitalería"
+  ],
+  "Dorotea Barnés": [
+   "Calle Dorotea Barnés"
+  ],
+  "Dos de Mayo": [
+   "Calle del Dos de Mayo"
+  ],
+  "Duque de Ahumada": [
+   "Calle Duque de Ahumada"
+  ],
+  "E": [
+   "Calle E"
+  ],
+  "Eladio Cilveti": [
+   "Calle Eladio Cilveti"
+  ],
+  "Emilio Arrieta": [
+   "Calle Emilio Arrieta"
+  ],
+  "Erletokieta": [
+   "Calle Erletokieta",
+   "Escaleras de Erletokieta"
+  ],
+  "Ermita": [
+   "Calle de la Ermita"
+  ],
+  "Ermitagaña": [
+   "Calle Ermitagaña"
+  ],
+  "Errotazar": [
+   "Calle Errotazar"
+  ],
+  "Esparza de Salazar": [
+   "Calle Esparza de Salazar"
+  ],
+  "Espoz y Mina": [
+   "Calle Espoz y Mina",
+   "Travesía Espoz y Mina"
+  ],
+  "Esquíroz": [
+   "Calle Esquíroz",
+   "Travesía Esquíroz"
+  ],
+  "Estafeta": [
+   "Calle Estafeta"
+  ],
+  "Estella": [
+   "Calle Estella",
+   "Carretera Estella"
+  ],
+  "Etxabakoitz": [
+   "Calle Etxabakoitz",
+   "Pasarela de Etxabakoitz"
+  ],
+  "Etxalar": [
+   "Calle Etxalar"
+  ],
+  "Etxarri Aranatz": [
+   "Calle Etxarri Aranatz"
+  ],
+  "Extremadura": [
+   "Calle Extremadura",
+   "Travesía Extremadura"
+  ],
+  "Ezcároz": [
+   "Calle Ezcároz"
+  ],
+  "Ezkaba": [
+   "Calle Ezkaba",
+   "Plaza Ezkaba"
+  ],
+  "F": [
+   "Calle F"
+  ],
+  "Felipe Gorriti": [
+   "Calle Felipe Gorriti"
+  ],
+  "Fermín Daoiz": [
+   "Calle Fermín Daoiz"
+  ],
+  "Fernando Remacha": [
+   "Calle Fernando Remacha"
+  ],
+  "Ferrocarril": [
+   "Calle del Ferrocarril"
+  ],
+  "Fidel Lázaro Aparicio": [
+   "Calle Fidel Lázaro Aparicio"
+  ],
+  "Florencio de Ansoleaga": [
+   "Calle Florencio de Ansoleaga"
+  ],
+  "Francisco Alesón": [
+   "Calle Francisco Alesón",
+   "Travesía Francisco Alesón"
+  ],
+  "Francisco Bergamín": [
+   "Calle Francisco Bergamín"
+  ],
+  "Francisco Berlanga Robles": [
+   "Calle Francisco Berlanga Robles"
+  ],
+  "Francisco Javier Sáenz de Oiza": [
+   "Calle de Francisco Javier Sáenz de Oiza"
+  ],
+  "Fuente del Hierro": [
+   "Calle Fuente del Hierro"
+  ],
+  "Fuente de la Teja": [
+   "Calle Fuente de la Teja"
+  ],
+  "Fuerte del Príncipe": [
+   "Calle del Fuerte del Príncipe"
+  ],
+  "G": [
+   "Calle G"
+  ],
+  "García Castañón": [
+   "Calle García Castañón"
+  ],
+  "García Ximénez": [
+   "Calle García Ximénez"
+  ],
+  "Garde": [
+   "Calle Garde"
+  ],
+  "General Los Arcos": [
+   "Calle General Los Arcos"
+  ],
+  "General Chinchilla": [
+   "Calle General Chinchilla"
+  ],
+  "Gerónimo de Uztariz": [
+   "Calle Gerónimo de Uztariz"
+  ],
+  "Goizueta": [
+   "Calle Goizueta"
+  ],
+  "González Tablas": [
+   "Calle de González Tablas"
+  ],
+  "Goroabe": [
+   "Calle Goroabe"
+  ],
+  "Grupo Barricada": [
+   "Calle Grupo Barricada"
+  ],
+  "Hilarión Eslava": [
+   "Calle Hilarión Eslava"
+  ],
+  "Huarte": [
+   "Calle Huarte"
+  ],
+  "Ibero": [
+   "Calle Ibero"
+  ],
+  "Igal": [
+   "Calle Igal"
+  ],
+  "Imárcoain": [
+   "Calle Imárcoain"
+  ],
+  "Inge Morath": [
+   "Calle Inge Morath"
+  ],
+  "Íñigo Arista": [
+   "Calle Íñigo Arista"
+  ],
+  "Irunlarrea": [
+   "Calle Irunlarrea"
+  ],
+  "Isaac Albéniz": [
+   "Calle Isaac Albéniz"
+  ],
+  "Isaba": [
+   "Calle Isaba"
+  ],
+  "Isabel Garbayo Ayala": [
+   "Calle Isabel Garbayo Ayala"
+  ],
+  "Iturralde y Suit": [
+   "Calle Iturralde y Suit"
+  ],
+  "Izalzu": [
+   "Calle Izalzu"
+  ],
+  "J Kalea": [
+   "Calle J Kalea"
+  ],
+  "Jaurrieta": [
+   "Calle Jaurrieta"
+  ],
+  "Javier": [
+   "Calle Javier"
+  ],
+  "Jerónimo de Arbolanche": [
+   "Calle Jerónimo de Arbolanche"
+  ],
+  "Jesús García Leoz": [
+   "Calle Jesús García Leoz"
+  ],
+  "Jesús Guridi": [
+   "Calle Jesús Guridi",
+   "Travesía Jesús Guridi"
+  ],
+  "Joaquín Beunza": [
+   "Calle Joaquín Beunza"
+  ],
+  "Joaquín Gaztambide": [
+   "Calle Joaquín Gaztambide"
+  ],
+  "Joaquín Imaz Martínez": [
+   "Calle Joaquín Imaz Martínez"
+  ],
+  "Joaquín Jarauta": [
+   "Calle Joaquín Jarauta"
+  ],
+  "Joaquín Larregla": [
+   "Calle Joaquín Larregla"
+  ],
+  "Joaquín Lizarraga": [
+   "Calle Joaquín Lizarraga"
+  ],
+  "Joaquín Maya": [
+   "Calle Joaquín Maya"
+  ],
+  "José Alonso": [
+   "Calle José Alonso"
+  ],
+  "José Luis Prieto": [
+   "Calle José Luis Prieto"
+  ],
+  "José Luis Prieto Gracia": [
+   "Calle José Luis Prieto Gracia"
+  ],
+  "José Manuel Baena Martín": [
+   "Calle José Manuel Baena Martín"
+  ],
+  "Jose María Beobide": [
+   "Calle Jose María Beobide"
+  ],
+  "José María Jimeno Jurío": [
+   "Calle José María Jimeno Jurío"
+  ],
+  "Juan de Goyeneche": [
+   "Calle Juan de Goyeneche"
+  ],
+  "Juan de Labrit": [
+   "Calle Juan de Labrit"
+  ],
+  "Juan María Guelbenzu": [
+   "Calle Juan María Guelbenzu",
+   "Travesía Juan María Guelbenzu"
+  ],
+  "Juan de Tarazona": [
+   "Calle Juan de Tarazona"
+  ],
+  "Juanito de la Rochapea": [
+   "Calle Juanito de la Rochapea"
+  ],
+  "Julia Bea Soto": [
+   "Calle Julia Bea Soto"
+  ],
+  "Julián Arteaga": [
+   "Calle Julián Arteaga"
+  ],
+  "Julián Gayarre": [
+   "Calle Julián Gayarre"
+  ],
+  "Juslarrocha": [
+   "Calle Juslarrocha"
+  ],
+  "K": [
+   "Calle K"
+  ],
+  "Kaskallueta": [
+   "Calle Kaskallueta"
+  ],
+  "L": [
+   "Calle L"
+  ],
+  "Labiano": [
+   "Calle Labiano"
+  ],
+  "Lago": [
+   "Calle del Lago"
+  ],
+  "Lakuntza": [
+   "Calle Lakuntza"
+  ],
+  "Larrabide": [
+   "Calle Larrabide"
+  ],
+  "Larrasoaña": [
+   "Calle Larrasoaña"
+  ],
+  "Leoncio Urabayen": [
+   "Calle de Leoncio Urabayen"
+  ],
+  "Lesaka": [
+   "Calle Lesaka"
+  ],
+  "Leyre": [
+   "Calle Leyre"
+  ],
+  "Lindachiquia": [
+   "Calle Lindachiquia"
+  ],
+  "Loma de Santa Lucía": [
+   "Calle Loma de Santa Lucía"
+  ],
+  "Londres": [
+   "Calle Londres"
+  ],
+  "Luis Morondo": [
+   "Calle Luis Morondo"
+  ],
+  "Lumbier": [
+   "Calle Lumbier"
+  ],
+  "M. Martínez de Ubago": [
+   "Calle M. Martínez de Ubago"
+  ],
+  "Madres de la Plaza de Mayo": [
+   "Calle Madres de la Plaza de Mayo"
+  ],
+  "Madrid": [
+   "Calle Madrid"
+  ],
+  "Magdalena": [
+   "Calle Magdalena",
+   "Puente de la Magdalena"
+  ],
+  "Manuel de Falla": [
+   "Calle Manuel de Falla"
+  ],
+  "Manuel Iribarren": [
+   "Calle Manuel Iribarren"
+  ],
+  "Manuel López González": [
+   "Calle Manuel López González"
+  ],
+  "Manuel Martinez de Ubago": [
+   "Calle Manuel Martinez de Ubago"
+  ],
+  "Mañueta": [
+   "Calle de la Mañueta",
+   "Mañueta"
+  ],
+  "Mari Ábrego": [
+   "Calle Mari Ábrego"
+  ],
+  "María Auxiliadora": [
+   "Calle María Auxiliadora"
+  ],
+  "María Camino Oscoz Urriza": [
+   "Calle María Camino Oscoz Urriza"
+  ],
+  "María Lacunza": [
+   "Calle María Lacunza"
+  ],
+  "María Luisa Elío Bernal": [
+   "Calle María Luisa Elío Bernal"
+  ],
+  "Mariano García": [
+   "Calle Mariano García"
+  ],
+  "Marqués de Rozalejo": [
+   "Calle Marqués de Rozalejo"
+  ],
+  "Martín Azpilcueta": [
+   "Calle Martín Azpilcueta"
+  ],
+  "Martín de Zalba": [
+   "Calle Martín de Zalba"
+  ],
+  "Matilde Huici Navaz": [
+   "Calle de Matilde Huici Navaz"
+  ],
+  "Mayor": [
+   "Calle Mayor"
+  ],
+  "Media Luna": [
+   "Calle Media Luna",
+   "Parque de la Media Luna"
+  ],
+  "Mendigorría": [
+   "Calle Mendigorría"
+  ],
+  "Mercaderes": [
+   "Calle Mercaderes"
+  ],
+  "Mercado": [
+   "Calle del Mercado"
+  ],
+  "Merced": [
+   "Calle de la Merced"
+  ],
+  "Miguel Astráin": [
+   "Calle Miguel Astráin"
+  ],
+  "Miguel Servet": [
+   "Calle Miguel Servet"
+  ],
+  "Milagro": [
+   "Calle Milagro"
+  ],
+  "Miluze": [
+   "Calle de Miluze",
+   "Puente de Miluze"
+  ],
+  "Miranda de Arga": [
+   "Calle Miranda de Arga"
+  ],
+  "Miravalles": [
+   "Calle Miravalles"
+  ],
+  "El Mochuelo": [
+   "Calle El Mochuelo"
+  ],
+  "Monreal": [
+   "Calle Monreal"
+  ],
+  "Muelle": [
+   "Calle del Muelle",
+   "Travesía del Muelle"
+  ],
+  "Mutilva Alta": [
+   "Calle Mutilva Alta"
+  ],
+  "Mutilva Baja": [
+   "Calle Mutilva Baja"
+  ],
+  "Navarrería": [
+   "Calle Navarrería"
+  ],
+  "Navarro Villoslada": [
+   "Calle Navarro Villoslada"
+  ],
+  "Navas de Tolosa": [
+   "Calle Navas de Tolosa"
+  ],
+  "Nazario Carriquiri": [
+   "Calle Nazario Carriquiri"
+  ],
+  "Nemesia Baztan Turrau": [
+   "Calle de Nemesia Baztan Turrau"
+  ],
+  "Nicanor Beistegui": [
+   "Calle Nicanor Beistegui"
+  ],
+  "Noáin": [
+   "Calle Noáin"
+  ],
+  "Norte": [
+   "Calle Norte"
+  ],
+  "Nuestra Señora de las Nieves": [
+   "Calle Nuestra Señora de las Nieves"
+  ],
+  "Nueva": [
+   "Calle Nueva"
+  ],
+  "Obieta": [
+   "Calle Obieta"
+  ],
+  "Ochagavía": [
+   "Calle Ochagavía"
+  ],
+  "Octavo Camino de la Milagrosa": [
+   "Calle Octavo Camino de la Milagrosa"
+  ],
+  "Olite": [
+   "Calle Olite"
+  ],
+  "Orcoyen": [
+   "Calle de Orcoyen"
+  ],
+  "Oronz": [
+   "Calle Oronz"
+  ],
+  "Ororbia": [
+   "Calle Ororbia"
+  ],
+  "Pablo Antoñana": [
+   "Calle Pablo Antoñana"
+  ],
+  "Padre Adoáin": [
+   "Calle Padre Adoáin"
+  ],
+  "Padre Barace": [
+   "Calle Padre Barace"
+  ],
+  "Padre Calatayud": [
+   "Calle Padre Calatayud"
+  ],
+  "Padre Maceda": [
+   "Calle Padre Maceda"
+  ],
+  "Padre Moret": [
+   "Calle Padre Moret"
+  ],
+  "Padre Tomás de Burgui": [
+   "Calle Padre Tomás de Burgui",
+   "Travesía Padre Tomás de Burgui"
+  ],
+  "Padre Tomás Esteban": [
+   "Calle Padre Tomás Esteban"
+  ],
+  "Palacio": [
+   "Calle del Palacio",
+   "Cuesta del Palacio"
+  ],
+  "Pascual Madoz": [
+   "Calle Pascual Madoz"
+  ],
+  "Paternáin": [
+   "Calle Paternáin"
+  ],
+  "Pau": [
+   "Calle Pau"
+  ],
+  "Paulino Caballero": [
+   "Calle Paulino Caballero"
+  ],
+  "Pedro Alcatarena": [
+   "Calle Pedro Alcatarena"
+  ],
+  "Pedro de Alejandría": [
+   "Calle Pedro de Alejandría"
+  ],
+  "Pedro de Aranaz": [
+   "Calle Pedro de Aranaz"
+  ],
+  "Pedro Fernández Serrano": [
+   "Calle Pedro Fernández Serrano"
+  ],
+  "Pedro I": [
+   "Calle de Pedro I"
+  ],
+  "Pedro Malón de Chaide": [
+   "Calle Pedro Malón de Chaide"
+  ],
+  "Pedro de Ursúa": [
+   "Calle Pedro de Ursúa"
+  ],
+  "Pintor Asarta": [
+   "Calle Pintor Asarta"
+  ],
+  "Pintor Asenjo": [
+   "Calle Pintor Asenjo"
+  ],
+  "Pintor Basiano": [
+   "Calle Pintor Basiano"
+  ],
+  "Pintor Ciga": [
+   "Calle Pintor Ciga"
+  ],
+  "Pintor Crispín": [
+   "Calle Pintor Crispín"
+  ],
+  "Pintor Maeztu": [
+   "Calle Pintor Maeztu"
+  ],
+  "Pintor Zubiri": [
+   "Calle Pintor Zubiri"
+  ],
+  "Plazaola": [
+   "Calle Plazaola",
+   "Puente del Plazaola",
+   "Travesía del Plazaola"
+  ],
+  "Pozo Blanco": [
+   "Calle Pozo Blanco"
+  ],
+  "Privilegio de la Unión": [
+   "Calle Privilegio de la Unión"
+  ],
+  "Provincias": [
+   "Calle Provincias"
+  ],
+  "Raimundo Lanas": [
+   "Calle Raimundo Lanas"
+  ],
+  "Ramón Aguinaga": [
+   "Calle Ramón Aguinaga"
+  ],
+  "Ramona Zapatero Zapatel": [
+   "Calle de Ramona Zapatero Zapatel"
+  ],
+  "Recoletas": [
+   "Calle de las Recoletas",
+   "Plaza de las Recoletas"
+  ],
+  "Redín": [
+   "Calle del Redín",
+   "Paseo del Redín"
+  ],
+  "Remigia Echarren": [
+   "Calle Remigia Echarren"
+  ],
+  "Remigio Múgica": [
+   "Calle Remigio Múgica"
+  ],
+  "Remiro de Goñi": [
+   "Calle de Remiro de Goñi"
+  ],
+  "Ribapurua": [
+   "Calle de Ribapurua"
+  ],
+  "La Rioja": [
+   "Calle de La Rioja"
+  ],
+  "Rodrigo Ximénez de Rada": [
+   "Calle Rodrigo Ximénez de Rada"
+  ],
+  "Sadar": [
+   "Calle Sadar"
+  ],
+  "Salsipuedes": [
+   "Calle Salsipuedes"
+  ],
+  "Salvador": [
+   "Calle del Salvador"
+  ],
+  "San Agustín": [
+   "Calle San Agustín"
+  ],
+  "San Alberto Magno": [
+   "Calle San Alberto Magno"
+  ],
+  "San Antón": [
+   "Calle San Antón"
+  ],
+  "San Antonio": [
+   "Calle San Antonio"
+  ],
+  "San Blas": [
+   "Calle San Blas",
+   "Plaza San Blas",
+   "Travesía San Blas"
+  ],
+  "San Cosme y San Damián": [
+   "Calle San Cosme y San Damián"
+  ],
+  "San Cristóbal": [
+   "Calle San Cristóbal"
+  ],
+  "San Fermín": [
+   "Calle San Fermín"
+  ],
+  "San Francisco": [
+   "Calle San Francisco",
+   "Plaza San Francisco"
+  ],
+  "San Gregorio": [
+   "Calle de San Gregorio"
+  ],
+  "San Guillén": [
+   "Calle San Guillén"
+  ],
+  "San Juan Bosco": [
+   "Calle San Juan Bosco",
+   "Travesía San Juan Bosco"
+  ],
+  "San Juan de Dios": [
+   "Calle San Juan de Dios"
+  ],
+  "San Lorenzo": [
+   "Calle San Lorenzo"
+  ],
+  "San Miguel": [
+   "Calle de San Miguel",
+   "Colonia San Miguel"
+  ],
+  "San Nicolás": [
+   "Calle de San Nicolás",
+   "Plaza de San Nicolás",
+   "Rincón de San Nicolás"
+  ],
+  "San Raimundo": [
+   "Calle San Raimundo"
+  ],
+  "San Roque": [
+   "Calle San Roque"
+  ],
+  "San Saturnino": [
+   "Calle San Saturnino"
+  ],
+  "Sancho el Mayor": [
+   "Calle Sancho el Mayor"
+  ],
+  "Sancho Ramírez": [
+   "Calle Sancho Ramírez"
+  ],
+  "Sandoval": [
+   "Calle Sandoval"
+  ],
+  "Sanduzelai": [
+   "Calle de Sanduzelai"
+  ],
+  "Sangüesa": [
+   "Calle Sangüesa"
+  ],
+  "Santa Alodia": [
+   "Calle de Santa Alodia"
+  ],
+  "Santa Engracia": [
+   "Calle Santa Engracia",
+   "Puente de Santa Engracia",
+   "Travesía de Santa Engracia"
+  ],
+  "Santa Lucía": [
+   "Calle de Santa Lucía",
+   "Paseo de Santa Lucía"
+  ],
+  "Santa Marta": [
+   "Calle Santa Marta"
+  ],
+  "Santa Nunila": [
+   "Calle de Santa Nunila"
+  ],
+  "Santa Vicenta María": [
+   "Calle Santa Vicenta María"
+  ],
+  "Santesteban": [
+   "Calle Santesteban"
+  ],
+  "Santo Andía": [
+   "Calle de Santo Andía"
+  ],
+  "Santo Domingo": [
+   "Calle de Santo Domingo"
+  ],
+  "Santos A. Ochandategui": [
+   "Calle Santos A. Ochandategui"
+  ],
+  "Sarriés": [
+   "Calle Sarriés"
+  ],
+  "Sebastián Albero": [
+   "Calle Sebastián Albero"
+  ],
+  "Serafín Olave": [
+   "Calle Serafín Olave"
+  ],
+  "Soto Aizoain": [
+   "Calle Soto Aizoain"
+  ],
+  "Soto de Lezkairu": [
+   "Calle Soto de Lezkairu"
+  ],
+  "Subiza": [
+   "Calle Subiza"
+  ],
+  "Taconera": [
+   "Calle de la Taconera",
+   "Parque de la Taconera"
+  ],
+  "Tafalla": [
+   "Calle Tafalla",
+   "Travesía de Tafalla"
+  ],
+  "Tajonar": [
+   "Calle Tajonar"
+  ],
+  "Tejería": [
+   "Calle Tejería"
+  ],
+  "Teobaldos": [
+   "Calle Teobaldos"
+  ],
+  "Teodoro Ochoa de Alda": [
+   "Calle Teodoro Ochoa de Alda"
+  ],
+  "Tiburcio de Redin": [
+   "Calle Tiburcio de Redin"
+  ],
+  "Tiebas": [
+   "Calle Tiebas"
+  ],
+  "Toda Aznarez": [
+   "Calle Toda Aznarez"
+  ],
+  "Torralba del Río": [
+   "Calle Torralba del Río"
+  ],
+  "Traselarre": [
+   "Calle Traselarre"
+  ],
+  "Trinidad Fernández Arenas": [
+   "Calle Trinidad Fernández Arenas"
+  ],
+  "Tudela": [
+   "Calle Tudela"
+  ],
+  "U": [
+   "Calle U"
+  ],
+  "Uharte Arakil": [
+   "Calle Uharte Arakil"
+  ],
+  "Universidad": [
+   "Calle Universidad"
+  ],
+  "Urroz": [
+   "Calle Urroz"
+  ],
+  "Urrutia": [
+   "Calle Urrutia"
+  ],
+  "Urzainqui": [
+   "Calle Urzainqui"
+  ],
+  "Uscarres": [
+   "Calle Uscarres"
+  ],
+  "Uztarroz": [
+   "Calle Uztarroz"
+  ],
+  "Valtierra": [
+   "Calle Valtierra"
+  ],
+  "Ventura Rodríguez": [
+   "Calle Ventura Rodríguez"
+  ],
+  "Vergel": [
+   "Calle del Vergel",
+   "Travesía Vergel"
+  ],
+  "Vicente Luis Garcera López": [
+   "Calle Vicente Luis Garcera López"
+  ],
+  "Victor Eusa": [
+   "Calle Victor Eusa"
+  ],
+  "Vidangoz": [
+   "Calle Vidangoz"
+  ],
+  "Villafranca": [
+   "Calle Villafranca"
+  ],
+  "Viñas": [
+   "Calle de las Viñas"
+  ],
+  "Vínculo": [
+   "Calle del Vínculo",
+   "Plaza del Vínculo"
+  ],
+  "Virgen de Codés": [
+   "Calle Virgen de Codés"
+  ],
+  "Virgen de Idoia": [
+   "Calle Virgen de Idoia"
+  ],
+  "Virgen de Jerusalén": [
+   "Calle Virgen de Jerusalén"
+  ],
+  "Virgen de Oskia": [
+   "Calle Virgen de Oskia"
+  ],
+  "Virgen del Puy": [
+   "Calle Virgen del Puy"
+  ],
+  "Virgen del Río": [
+   "Calle Virgen del Río"
+  ],
+  "Virgen del Soto": [
+   "Calle Virgen del Soto"
+  ],
+  "Virgen de Ujué": [
+   "Calle Virgen de Ujué"
+  ],
+  "Virgen del Villar": [
+   "Calle Virgen del Villar"
+  ],
+  "Vuelta de Aranzadi": [
+   "Calle Vuelta de Aranzadi"
+  ],
+  "Vuelta del Castillo": [
+   "Calle de la Vuelta del Castillo",
+   "Travesía Vuelta del Castillo"
+  ],
+  "Yanguas y Miranda": [
+   "Calle de Yanguas y Miranda"
+  ],
+  "Zapatería": [
+   "Calle Zapatería"
+  ],
+  "Zolina": [
+   "Calle Zolina"
+  ],
+  "Zuasti": [
+   "Calle Zuasti"
+  ],
+  "Zúñiga": [
+   "Calle Zúñiga"
+  ],
+  "Bentaondoa": [
+   "Camino de Bentaondoa"
+  ],
+  "Burlada": [
+   "Camino Burlada"
+  ],
+  "Caparroso": [
+   "Camino Caparroso"
+  ],
+  "Cementerio": [
+   "Camino del Cementerio",
+   "Carretera del Cementerio"
+  ],
+  "Donapea": [
+   "Camino Donapea"
+  ],
+  "Francés": [
+   "Camino Francés"
+  ],
+  "Molino de Caparroso": [
+   "Camino Molino de Caparroso"
+  ],
+  "Rojo": [
+   "Camino Rojo"
+  ],
+  "Badostáin": [
+   "Carretera Badostáin"
+  ],
+  "Echavacoiz - Campanas": [
+   "Carretera Echavacoiz - Campanas"
+  ],
+  "Esquíroz - Imárcoain": [
+   "Carretera Esquíroz - Imárcoain"
+  ],
+  "Mendillorri - Badostáin": [
+   "Carretera Mendillorri - Badostáin"
+  ],
+  "Mendillorri - Badostain errepidea": [
+   "Carretera Mendillorri - Badostain errepidea"
+  ],
+  "Pamplona - Estella (Etxauri)": [
+   "Carretera Pamplona - Estella (Etxauri)"
+  ],
+  "Sarriguren": [
+   "Carretera de Sarriguren"
+  ],
+  "La Reina": [
+   "Cuesta de La Reina"
+  ],
+  "Dirección General de Medio Ambiente y Ordenación del Territorio": [
+   "Dirección General de Medio Ambiente y Ordenación del Territorio"
+  ],
+  "Julio Ruiz de Alda": [
+   "Grupo Julio Ruiz de Alda"
+  ],
+  "Larraina": [
+   "Grupo Larraina"
+  ],
+  "grupo Oskotz auzunea": [
+   "grupo Oskotz auzunea"
+  ],
+  "Rinaldi": [
+   "Grupo Rinaldi"
+  ],
+  "San Pedro": [
+   "Grupo San Pedro",
+   "Pasarela San Pedro",
+   "Puente de San Pedro"
+  ],
+  "Urdánoz": [
+   "Grupo Urdánoz"
+  ],
+  "Iruñeko etorbidea": [
+   "Iruñeko etorbidea"
+  ],
+  "Kordobila bidea": [
+   "Kordobila bidea"
+  ],
+  "Mugazuri bidea": [
+   "Mugazuri bidea"
+  ],
+  "Nabarreria": [
+   "Nabarreria"
+  ],
+  "Orvina I": [
+   "Orvina I"
+  ],
+  "Aranzadi": [
+   "Parque Aranzadi"
+  ],
+  "fluvial de la Comarca de Pamplona": [
+   "Parque fluvial de la Comarca de Pamplona"
+  ],
+  "Tomás Caballero": [
+   "Parque Tomás Caballero"
+  ],
+  "Trinitarios": [
+   "Parque Trinitarios"
+  ],
+  "Jacoba": [
+   "Pasadizo de la Jacoba"
+  ],
+  "Seminario": [
+   "Pasaje Seminario"
+  ],
+  "Alemanes": [
+   "Pasarela Alemanes"
+  ],
+  "Grupo Urdánoz": [
+   "Pasarela Grupo Urdánoz"
+  ],
+  "Labrit": [
+   "Pasarela de Labrit"
+  ],
+  "Viveros": [
+   "Pasarela de los Viveros"
+  ],
+  "25 de Noviembre": [
+   "Paseo 25 de Noviembre"
+  ],
+  "Anelier": [
+   "Paseo Anelier"
+  ],
+  "Antonio Pérez Goyena": [
+   "Paseo Antonio Pérez Goyena"
+  ],
+  "Doctor Arazuri": [
+   "Paseo Doctor Arazuri"
+  ],
+  "Donantes de Sangre": [
+   "Paseo Donantes de Sangre"
+  ],
+  "Enamorados": [
+   "Paseo de los Enamorados"
+  ],
+  "Fermín Ezcurra": [
+   "Paseo Fermín Ezcurra"
+  ],
+  "Fernando Redón Huici": [
+   "Paseo Fernando Redón Huici"
+  ],
+  "fluvial Elortz-Sadar": [
+   "Paseo fluvial Elortz-Sadar"
+  ],
+  "García el de Nájera": [
+   "Paseo García el de Nájera"
+  ],
+  "Hemingway": [
+   "Paseo Hemingway"
+  ],
+  "José María Lacarra": [
+   "Paseo José María Lacarra"
+  ],
+  "Juan Moya Bernedo": [
+   "Paseo de Juan Moya Bernedo"
+  ],
+  "Kosterapea": [
+   "Paseo Kosterapea"
+  ],
+  "Mariano Arigita": [
+   "Paseo Mariano Arigita"
+  ],
+  "Premin de Iruña": [
+   "Paseo Premin de Iruña"
+  ],
+  "Ronda": [
+   "Paseo de Ronda"
+  ],
+  "Sandua": [
+   "Paseo Sandua",
+   "Travesía Sandua"
+  ],
+  "Sarasate": [
+   "Paseo Sarasate"
+  ],
+  "Ugaldeta": [
+   "Paseo Ugaldeta"
+  ],
+  "Paso Inferior Avenida de Navarra": [
+   "Paso Inferior Avenida de Navarra"
+  ],
+  "Paso inferior San Jorge": [
+   "Paso inferior San Jorge"
+  ],
+  "Patio A": [
+   "Patio A"
+  ],
+  "Patio C": [
+   "Patio C"
+  ],
+  "patio de caballos": [
+   "patio de caballos"
+  ],
+  "Pista Roja de Azpilagaña": [
+   "Pista Roja de Azpilagaña"
+  ],
+  "Almiradío de Navascués": [
+   "Plaza Almiradío de Navascués"
+  ],
+  "Ángel María Pascual": [
+   "Plaza Ángel María Pascual"
+  ],
+  "Auzolan": [
+   "Plaza Auzolan"
+  ],
+  "Baluarte": [
+   "Plaza del Baluarte"
+  ],
+  "Biblioteca": [
+   "Plaza de la Biblioteca"
+  ],
+  "Blanca de Navarra": [
+   "Plaza Blanca de Navarra"
+  ],
+  "Burgos": [
+   "Plaza de los Burgos"
+  ],
+  "Cafetería": [
+   "Plaza de la Cafetería"
+  ],
+  "Castillo": [
+   "Plaza del Castillo"
+  ],
+  "Consistorial": [
+   "Plaza Consistorial"
+  ],
+  "Doctor Ortiz de Landazuri": [
+   "Plaza del Doctor Ortiz de Landazuri"
+  ],
+  "Estación": [
+   "Plaza de la Estación"
+  ],
+  "Europa": [
+   "Plaza de Europa"
+  ],
+  "Euskera": [
+   "Plaza del Euskera"
+  ],
+  "Félix Huarte": [
+   "Plaza Félix Huarte"
+  ],
+  "Fueros de Navarra": [
+   "Plaza de los Fueros de Navarra"
+  ],
+  "Gazólaz": [
+   "Plaza Gazólaz"
+  ],
+  "Góngora": [
+   "Plaza Góngora"
+  ],
+  "Guitarrista Sabicas": [
+   "Plaza Guitarrista Sabicas"
+  ],
+  "Haizea": [
+   "Plaza Haizea"
+  ],
+  "Iturriotzaga": [
+   "Plaza Iturriotzaga"
+  ],
+  "Jardines del Reino de Navarra": [
+   "Plaza Jardines del Reino de Navarra"
+  ],
+  "José Miguel de Barandiarán": [
+   "Plaza José Miguel de Barandiarán"
+  ],
+  "Juan XXIII": [
+   "Plaza de Juan XXIII"
+  ],
+  "Julio Altadill": [
+   "Plaza de Julio Altadill"
+  ],
+  "Julio Caro Baroja": [
+   "Plaza Julio Caro Baroja"
+  ],
+  "Lakuondo": [
+   "Plaza Lakuondo"
+  ],
+  "Leonor de Trastámara": [
+   "Plaza Leonor de Trastámara"
+  ],
+  "Libertad": [
+   "Plaza de la Libertad"
+  ],
+  "Margarita de Navarra": [
+   "Plaza Margarita de Navarra"
+  ],
+  "María Carmen Huder Carlosena": [
+   "Plaza de María Carmen Huder Carlosena"
+  ],
+  "Merindades": [
+   "Plaza Merindades"
+  ],
+  "Monasterios de Navarra": [
+   "Plaza Monasterios de Navarra"
+  ],
+  "Mujeres Represaliadas": [
+   "Plaza de las Mujeres Represaliadas"
+  ],
+  "Obispo Irurita": [
+   "Plaza Obispo Irurita"
+  ],
+  "La Orden de Malta": [
+   "Plaza de La Orden de Malta"
+  ],
+  "La Pamplonesa": [
+   "Plaza La Pamplonesa"
+  ],
+  "Paz": [
+   "Plaza de la Paz"
+  ],
+  "Pedro de Axular": [
+   "Plaza Pedro de Axular"
+  ],
+  "Pellejerías": [
+   "Plaza de Pellejerías"
+  ],
+  "Pío Baroja": [
+   "Plaza de Pío Baroja"
+  ],
+  "Pirámide": [
+   "Plaza Pirámide"
+  ],
+  "Pompeyo": [
+   "Plaza Pompeyo"
+  ],
+  "Prado de la Cera": [
+   "Plaza Prado de la Cera"
+  ],
+  "Príncipe de Viana": [
+   "Plaza Príncipe de Viana"
+  ],
+  "Puente la Reina": [
+   "Plaza Puente la Reina"
+  ],
+  "Reloj": [
+   "Plaza del Reloj"
+  ],
+  "Ripa de Beloso": [
+   "Plaza de la Ripa de Beloso"
+  ],
+  "Roja": [
+   "Plaza Roja"
+  ],
+  "Salesianos": [
+   "Plaza Salesianos"
+  ],
+  "San Juan de la Cadena": [
+   "Plaza San Juan de la Cadena"
+  ],
+  "San Rafael": [
+   "Plaza San Rafael"
+  ],
+  "Sancho Abarca": [
+   "Plaza Sancho Abarca"
+  ],
+  "Santa Ana": [
+   "Plaza Santa Ana"
+  ],
+  "Santa Cecilia": [
+   "Plaza Santa Cecilia"
+  ],
+  "Santa María la Real": [
+   "Plaza de Santa María la Real"
+  ],
+  "Santa Teresa de Jesús": [
+   "Plaza Santa Teresa de Jesús"
+  ],
+  "Santiago": [
+   "Plaza de Santiago"
+  ],
+  "Soto": [
+   "Plaza del Soto"
+  ],
+  "Toros de Pamplona": [
+   "Plaza de Toros de Pamplona"
+  ],
+  "Txantrea": [
+   "Plaza Txantrea"
+  ],
+  "Virgen de la O": [
+   "Plaza de la Virgen de la O"
+  ],
+  "Virgen del Perdón": [
+   "Plaza Virgen del Perdón"
+  ],
+  "Virrey Armendáriz": [
+   "Plaza Virrey Armendáriz"
+  ],
+  "Xavier Mina": [
+   "Plaza Xavier Mina"
+  ],
+  "Yamaguchi": [
+   "Plaza Yamaguchi"
+  ],
+  "Consejo": [
+   "Plazuela del Consejo"
+  ],
+  "San José": [
+   "Plazuela de San José"
+  ],
+  "Iturrondo": [
+   "Polígono Iturrondo"
+  ],
+  "Zumalacarregui": [
+   "Portal de Zumalacarregui"
+  ],
+  "Azella": [
+   "Puente de Azella"
+  ],
+  "Chantrea": [
+   "Puente de la Chantrea"
+  ],
+  "Cuatrovientos": [
+   "Puente de Cuatrovientos"
+  ],
+  "Nuevo de Acella Landa": [
+   "Puente Nuevo de Acella Landa"
+  ],
+  "Las Oblatas": [
+   "Puente de Las Oblatas"
+  ],
+  "Rectorado": [
+   "Puente de Rectorado"
+  ],
+  "Rochapea": [
+   "Puente de la Rochapea"
+  ],
+  "Tubos": [
+   "Puente Tubos"
+  ],
+  "UPNA": [
+   "Puente de la UPNA"
+  ],
+  "Puerta del Socorro": [
+   "Puerta del Socorro"
+  ],
+  "Aduana": [
+   "Rincón de la Aduana"
+  ],
+  "Belena": [
+   "Rincón de la Belena"
+  ],
+  "Azpilagaña": [
+   "Ronda de Azpilagaña"
+  ],
+  "Landaben": [
+   "Ronda de Landaben"
+  ],
+  "Reina Catalina de Foix": [
+   "Ronda de la Reina Catalina de Foix"
+  ],
+  "Santa Luzia Aldapa kalea": [
+   "Santa Luzia Aldapa kalea"
+  ],
+  "Ave María": [
+   "Travesía Ave María"
+  ],
+  "Calle A": [
+   "Travesía Calle A"
+  ],
+  "Espronceda": [
+   "Travesía Espronceda"
+  ],
+  "Etxabakoitz Alto": [
+   "Travesía Etxabakoitz Alto"
+  ],
+  "Glacis": [
+   "Travesía de los Glacis"
+  ],
+  "Huertas": [
+   "Travesía Huertas"
+  ],
+  "TUC - EHG Servicio Especial Refuerzo": [
+   "TUC - EHG Servicio Especial Refuerzo"
+  ],
+  "Unai Salanueva plaza": [
+   "Unai Salanueva plaza"
+  ]
+ }
+}

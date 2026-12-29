@@ -31,25 +31,48 @@ Docker installs them from each `requirements.txt` (Python) and `package.json` (N
 curl http://localhost:3000/api/health
 ```
 
-## 6. Street data
-The streets and districts of Pamplona are already in `streets/data/`, and the `streets` service copies them to PostgreSQL every time it starts. No download is needed.
+## 6. Data
+Everything that the app needs is already in `streets/data/`, and the `streets` service copies it to PostgreSQL every time it starts. No download and no API key are needed.
 
-To see how many streets each district has:
+People and saints are in the table `honoree`. Places, events and groups are in the table `place`.
 
-```
-docker compose exec postgres psql -U kalemoria -c "SELECT district.name, count(*) FROM street JOIN district ON district.id = street.district_id GROUP BY district.name ORDER BY count(*) DESC"
-```
-
-Optional: to download the streets again from OpenStreetMap (it can take a few minutes, because the public server is often busy):
+To see the story of a street:
 
 ```
-docker compose exec streets python pipeline/step1_get_streets.py
+docker compose exec postgres psql -U kalemoria -c "SELECT street.name, honoree.name, birth, death, bio FROM street JOIN honoree ON honoree.id = honoree_id WHERE street.name = 'Paseo Sarasate'"
+```
+
+### How the data was made
+Five scripts in `streets/pipeline/`, in this order:
+
+| Script | What it does | Result in `streets/data/` |
+|---|---|---|
+| `get_streets.py` | Downloads the streets from OpenStreetMap | `streets.geojson` |
+| `classify_names.py` | Decides if each name is a person, saint, place, event or other | `classified.json` |
+| `link_wikidata.py` | Searches each name in Wikidata and gives points to the candidates | `wikidata_candidates.json`, `links.json` |
+| `get_facts.py` | Gets dates, gender, occupations and the Wikipedia introduction | `facts.json` |
+| `write_stories.py` | Joins everything and adds the short bios | `stories.json` |
+
+To run one of them again (optional; searches that are already saved are not repeated):
+
+```
+docker compose exec streets python pipeline/link_wikidata.py
 docker compose restart streets
 ```
 
-Sources:
+### Use of AI
+An AI model (Claude) did three tasks: classify the names that a rule cannot solve, choose between doubtful Wikidata candidates, and write the short bios from `facts.json`. The app does not call the AI. The scripts write the questions to `streets/data/ai/*_questions.json`, Claude answered them once by hand, and the answers are saved in `*_answers.json`. New streets would need this manual step again.
+
+### Limitations
+- 487 of the 734 streets have a story. The others have a common name ("Calle Mayor"), or we did not find the right entity in Wikidata.
+- No link has been checked by a person yet, so the column `verified` is false in all the streets.
+- A few entries of OpenStreetMap are not real streets.
+
+### Sources
 - Streets: © OpenStreetMap contributors, [ODbL](https://www.openstreetmap.org/copyright).
 - Districts: Ayuntamiento de Pamplona / Iruñeko Udala, [URBA_Pol_Barrios](https://sig.pamplona.es/descargas/URBA_Pol_Barrios.zip), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). File dated February 2024.
+- Facts: [Wikidata](https://www.wikidata.org), CC0.
+- Text used for the bios: [Spanish Wikipedia](https://es.wikipedia.org), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Each honouree keeps the link to its article.
 
 ## 7. Tests
 

@@ -1,4 +1,4 @@
-"""Pipeline step 1: download the streets of Pamplona from OpenStreetMap.
+"""Pipeline, first script: download the streets of Pamplona from OpenStreetMap.
 
 The result is saved in data/, so the app never needs to repeat the download.
 """

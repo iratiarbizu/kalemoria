@@ -1,0 +1,2292 @@
+{
+ "instructions": "Each question is a name used by streets of Pamplona, with its candidates in Wikidata.\nAnswer with a JSON object: {\"<key>\": {\"qid\": ..., \"confidence\": ...}}.\n- qid: the candidate that gives its name to the street, or null if none is right.\n- confidence: from 0 to 1.\nBeing from Navarre is a good sign, but not a proof. Do not guess: null is a good answer.",
+ "questions": {
+  "Ildebrando Antoniutti": {
+   "category": "person",
+   "streets": [
+    "Antoniutti"
+   ],
+   "candidates": {
+    "Q1114130": "Ildebrando Antoniutti | cardenal y arzobispo católico italiano (1898-1974) | 1898-1974"
+   }
+  },
+  "Río Arga": {
+   "category": "place",
+   "streets": [
+    "Argako Ibai-pasealekua",
+    "Calle Río Arga",
+    "Travesía Río Arga"
+   ],
+   "candidates": {
+    "Q61070093": "Río Arga | revista literaria y cultural de Navarra",
+    "Q20360": "Arga | río de España",
+    "Q134521762": "CPEIP Berbinzana Rio Arga HLHIP | centro educativo en Berbinzana (España)",
+    "Q24002955": "río Argañoso | curso de agua de España",
+    "Q112981065": "río Arganza | río afluente del río Narcea, Asturias, España"
+   }
+  },
+  "Baja Navarra": {
+   "category": "place",
+   "streets": [
+    "Avenida Baja Navarra"
+   ],
+   "candidates": {
+    "Q638503": "Baja Navarra | demarcación territorial en la vertiente septentrional del Pirineo occidental",
+    "Q63021609": "Reino de Navarra Ultrapuertos | (1512-1620)  reino vasallo de Francia desde 1512",
+    "Q25479605": "Baja Navarra, 9bis | Edificio protegido en Pamplona",
+    "Q66439055": "Baja Navarra, 39 | Edificio protegido en Pamplona",
+    "Q66439053": "Baja Navarra, 15-17 | Edificio protegido en Pamplona",
+    "Q66439050": "Baja Navarra, 11 | Edificio protegido en Pamplona",
+    "Q66438575": "Baja Navarra, 43 | Edificio protegido en Pamplona"
+   }
+  },
+  "Bayona": {
+   "category": "place",
+   "streets": [
+    "Avenida de Bayona",
+    "Travesía Bayona"
+   ],
+   "candidates": {
+    "Q134674": "Bayona | comuna francesa",
+    "Q37570719": "Bayona | apellido",
+    "Q748867": "Bayona | municipio de la provincia de Pontevedra, España",
+    "Q12384010": "Bayona | parroquia civil española del municipio de Bayona, provincia de Pontevedra, Galicia",
+    "Q31281064": "Bayona | parroquia española civil del municipio de Bayona, provincia de Pontevedra, Galicia",
+    "Q49858528": "Bayona",
+    "Q110658388": "Bayona | despoblado de España"
+   }
+  },
+  "Erripagaña": {
+   "category": "place",
+   "streets": [
+    "Avenida Erripagaña"
+   ],
+   "candidates": {
+    "Q12257146": "Erripagaña"
+   }
+  },
+  "Galicia": {
+   "category": "place",
+   "streets": [
+    "Avenida de Galicia"
+   ],
+   "candidates": {
+    "Q3908": "Galicia | comunidad autónoma de España",
+    "Q180086": "Galicia de los Cárpatos | región de Europa Central",
+    "Q52353463": "Ysabel (A-06) | Buque de Transporte Logístico del ejército español",
+    "Q3094731": "Galicia | semanario de Cuba (1902-1930)",
+    "Q16303340": "Galicia",
+    "Q12389874": "Galicia | Madrid (1906-1909)",
+    "Q9307": "gallego | lengua romance"
+   }
+  },
+  "Guipúzcoa": {
+   "category": "place",
+   "streets": [
+    "Avenida de Guipúzcoa"
+   ],
+   "candidates": {
+    "Q95010": "Guipúzcoa | provincia de la comunidad autónoma del País Vasco, España",
+    "Q5564085": "Guipúzcoa | circunscripción electoral",
+    "Q32984848": "Guipúzcoa | circunscripción electoral de las Cortes republicanas (España, 1931-1939)",
+    "Q58214104": "Guipúzcoa | circunscripción electoral del Senado de España",
+    "Q105608005": "Guipúzcoa. Los bolos | cuadro de Joaquín Sorolla",
+    "Q12891338": "Guipúzcoa",
+    "Q126201528": "Guipúzcoa | obra escrita por Javier María Sada"
+   }
+  },
+  "Juan Pablo II": {
+   "category": "person",
+   "streets": [
+    "Avenida Juan Pablo II"
+   ],
+   "candidates": {
+    "Q989": "Juan Pablo II | 264.º papa de la Iglesia católica | 1920-2005",
+    "Q50691116": "Juan Pablo II | Estación de TransmiCable Homónima del barrio al que pertenece.",
+    "Q61243120": "Juan Pablo II | localidad del municipio de Tepatitlán, Jalisco, México",
+    "Q141658221": "Juan Pablo II | barrio del municipio de Matagalpa, departamento de Matagalpa, Nicaragua",
+    "Q113925730": "Juan Pablo II | cuadro de Giuseppe Frascaroli",
+    "Q123575473": "Asociación Club Deportivo Juan Pablo II College | club de fútbol peruano",
+    "Q20225536": "Juan Pablo II"
+   }
+  },
+  "Navarra": {
+   "category": "place",
+   "streets": [
+    "Avenida de Navarra",
+    "Paso Inferior Avenida de Navarra"
+   ],
+   "candidates": {
+    "Q4018": "Navarra | comunidad foral de España",
+    "Q3268482": "Navarra | crucero ligero español (1923)",
+    "Q638503": "Baja Navarra | demarcación territorial en la vertiente septentrional del Pirineo occidental",
+    "Q88182609": "Navarra | circunscripción electoral de Segunda República Española",
+    "Q24004404": "provincia de Navarra | provincia española",
+    "Q6982118": "Navarra | circunscripción electoral del Congreso de los Diputados",
+    "Q976624": "Navarra | denominación de origen protegida vinícola española"
+   }
+  },
+  "Pamplona": {
+   "category": "place",
+   "streets": [
+    "Avenida de Pamplona",
+    "Carretera Pamplona",
+    "Iruñeko etorbidea"
+   ],
+   "candidates": {
+    "Q10282": "Pamplona | municipio y capital de la Comunidad Foral de Navarra y capital del histórico Reino de Navarra",
+    "Q37528329": "Pamplona | apellido",
+    "Q208886": "Pamplona | municipio de Filipinas en la provincia de Camarines Sur",
+    "Q10615730": "Pamplona | género de insectos",
+    "Q49324": "Pamplona | municipio de Filipinas en la provincia de Cagayán",
+    "Q997796": "Pamplona | municipio colombiano del departamento de Norte de Santander",
+    "Q1314151": "Aeropuerto de Pamplona | aeropuerto español"
+   }
+  },
+  "Pío XII": {
+   "category": "person",
+   "streets": [
+    "Avenida Pío XII"
+   ],
+   "candidates": {
+    "Q2635957": "Pío XII | estación del Metro de Madrid",
+    "Q20240152": "Pío XII | pueblo rural en el Municipio de Huimilpan entre el bosque y naturaleza",
+    "Q2604": "Pío XII | 260.º papa de la Iglesia católica y 2.º Pontífice Soberano del Estado de la Ciudad del Vaticano | 1876-1958",
+    "Q133932325": "Barrio Pío XII",
+    "Q1833985": "Pio XII",
+    "Q16623547": "Pío XII | barrio de Jerez de la Frontera, España",
+    "Q140054671": "Pio Xii | escuela en São Paulo"
+   }
+  },
+  "Roncesvalles": {
+   "category": "place",
+   "streets": [
+    "Avenida Roncesvalles"
+   ],
+   "candidates": {
+    "Q917891": "Roncesvalles | municipio de Navarra, España",
+    "Q748399": "Roncesvalles | Municipio colombiano del departamento del Tolima",
+    "Q20216783": "Roncesvalles | asentamiento en Matamoros, Mexico",
+    "Q120171530": "Roncesvalles | capital del municipio homónimo de Navarra, España",
+    "Q125907136": "Roncesvalles | edición publicada en 1978 de la obra escrita por José María Jimeno Jurío",
+    "Q125907090": "Roncesvalles | obra escrita por José María Jimeno Jurío",
+    "Q1305618": "Puerto de Ibañeta | paso de montaña español ubicado en los Pirineos"
+   }
+  },
+  "Ignacio de Loyola": {
+   "category": "saint",
+   "streets": [
+    "Avenida San Ignacio"
+   ],
+   "candidates": {
+    "Q44281": "Ignacio de Loyola | sacerdote, teólogo y santo católico español de origen vasco (1491–1556), cofundador y primer superior general de la Compañía de Jesús (1541–1556) y autor de los Ejercicios espirituales | 1491-1556",
+    "Q52162319": "Ignacio de Loyola | nombre masculino",
+    "Q26085451": "Ignacio de Loyola | película de 2016",
+    "Q434635": "Ignacio de Loyola Brandao | escritor brasileño | 1936-?",
+    "Q11694923": "Nacho Mañó | cantautor, músico y productor musical español. | 1963-?",
+    "Q16145999": "Ignacio Abeledo | futbolista español | 1996-?",
+    "Q64785041": "Ignacio de Loyola: sólo y a pie (biografía) | Ignacio de Loyola obra biográfica de Tellechea Idígoras"
+   }
+  },
+  "Jorge de Capadocia": {
+   "category": "saint",
+   "streets": [
+    "Avenida de San Jorge",
+    "Pasarela de San Jorge",
+    "Paso inferior San Jorge",
+    "Puente de San Jorge"
+   ],
+   "candidates": {
+    "Q48438": "San Jorge | militar romano, mártir y santo de la Iglesia cristiana | 275-303",
+    "Q1346458": "Jorge de Capadocia | Obispo arriano de Alejandría | 320-361",
+    "Q10308279": "Jorge da Capadócia"
+   }
+  },
+  "Zaragoza": {
+   "category": "place",
+   "streets": [
+    "Avenida de Zaragoza"
+   ],
+   "candidates": {
+    "Q10305": "Zaragoza | municipio capital de la Comunidad Autónoma de Aragón, España",
+    "Q31926034": "Zaragoza | ciudad capital del municipio del mismo nombre en España, antigua Caesaraugusta",
+    "Q37018585": "Zaragoza | apellido",
+    "Q55180": "provincia de Zaragoza | provincia de Aragón (España)",
+    "Q3844606": "Municipio de Zaragoza | municipio del estado de Coahuila, México",
+    "Q13670": "Siracusa | comuna italiana",
+    "Q20232951": "Zaragoza | cabecera del municipio de Zaragoza, Puebla, México"
+   }
+  },
+  "Portal Nuevo": {
+   "category": "place",
+   "streets": [
+    "Bajada del Portal Nuevo"
+   ],
+   "candidates": {
+    "Q66144038": "Portal Nuevo, 12 | bien protegido en Tafalla",
+    "Q66144040": "Portal Nuevo, 2 | bien protegido en Tafalla"
+   }
+  },
+  "El Irati": {
+   "category": "other",
+   "streets": [
+    "Calle \"El Irati\""
+   ],
+   "candidates": {
+    "Q16567308": "Ferrocarril Pamplona-Sangüesa \"El Irati\" | antigua línea de ferrocarril español"
+   }
+  },
+  "Aguilar de Codés": {
+   "category": "place",
+   "streets": [
+    "Calle Aguilar"
+   ],
+   "candidates": {
+    "Q1635769": "Aguilar de Codés | municipio de Navarra, España",
+    "Q24012524": "Aguilar de Codés",
+    "Q108804040": "Aguilar de Codés GN | estación meteorológica",
+    "Q126830375": "casa consistorial de Aguilar de Codés | edificio sede del Ayuntamiento de Aguilar de Codés"
+   }
+  },
+  "Ana de Velasco": {
+   "category": "person",
+   "streets": [
+    "Calle Ana de Velasco",
+    "Travesía Ana de Velasco"
+   ],
+   "candidates": {
+    "Q4750531": "Ana de Velasco y Girón | duquesa consorte de Braganza | 1585-1607",
+    "Q110588494": "Ana de Velasco y Herrera |  | ?-?"
+   }
+  },
+  "Ángel Postigo": {
+   "category": "person",
+   "streets": [
+    "Calle Ángel Postigo"
+   ],
+   "candidates": {
+    "Q109327046": "Ángel Postigo Mejías | víctima del terrorismo de ETA | ?-1980"
+   }
+  },
+  "Aoiz": {
+   "category": "place",
+   "streets": [
+    "Calle Aoiz"
+   ],
+   "candidates": {
+    "Q2142215": "Aoiz | municipio de Navarra, España",
+    "Q63162630": "Aoiz | apellido",
+    "Q24003647": "Aoiz",
+    "Q108804359": "Aoiz MAN | estación meteorológica",
+    "Q108804041": "Aoiz GN | estación meteorológica",
+    "Q110187231": "casa consistorial de Aoiz | edificio sede del Ayuntamiento de Aoiz"
+   }
+  },
+  "Aralar": {
+   "category": "place",
+   "streets": [
+    "Calle Aralar",
+    "Travesía Aralar"
+   ],
+   "candidates": {
+    "Q625556": "Aralar | partido político independentista de ámbito vasco-navarro, en España",
+    "Q3111010": "sierra de Aralar | sierra en los Montes vascos",
+    "Q108064377": "Aralar | área protegida de España",
+    "Q18033146": "SLC25A12 | gen de la especie Homo sapiens",
+    "Q29720973": "aralar1",
+    "Q128441760": "Aralar",
+    "Q134522157": "Esc. Mús. Púb. Lekunberri Aralar | centro educativo en Lekunberri (España)"
+   }
+  },
+  "Arbizu": {
+   "category": "place",
+   "streets": [
+    "Calle Arbizu",
+    "Travesía Arbizu"
+   ],
+   "candidates": {
+    "Q37505530": "Arbizu | apellido",
+    "Q1645754": "Arbizu | municipio de Navarra, España",
+    "Q24012513": "Arbizu",
+    "Q88806072": "Carlos I. Arbizu |  | 1985-?",
+    "Q134521743": "CPEIP Arbizuko Herri Eskola HLHIP | centro educativo en Arbizu (España)",
+    "Q66099968": "casa consistorial de Arbizu | edificio sede del Ayuntamiento de Arbizu",
+    "Q26694224": "alcalde de Arbizu | cargo político en España"
+   }
+  },
+  "Arguedas": {
+   "category": "place",
+   "streets": [
+    "Calle Arguedas"
+   ],
+   "candidates": {
+    "Q30307854": "Arguedas | apellido",
+    "Q1763705": "Arguedas | municipio de Navarra, España",
+    "Q24012508": "Arguedas",
+    "Q1395155": "Alcides Arguedas | escritor y político boliviano | 1879-1946",
+    "Q96314921": "estación de Arguedas-Muskaria | antigua estación de ferrocarril",
+    "Q107553823": "Mancomunidad de Servicios Sociales de las Villas de Arguedas, Valtierra, Villafranca, Milagro y Cadreita | mancomunidad de la provincia de Navarra, España",
+    "Q126830404": "casa consistorial de Arguedas | edificio sede del Ayuntamiento de Arguedas"
+   }
+  },
+  "Artajona": {
+   "category": "place",
+   "streets": [
+    "Calle Artajona"
+   ],
+   "candidates": {
+    "Q1645743": "Artajona | municipio de Navarra, España",
+    "Q24012503": "Villa de Artajona",
+    "Q115499330": "Artajona | vértice geodésico en Artajona, España",
+    "Q125903763": "Artajona | obra escrita por José María Jimeno Jurío",
+    "Q125903776": "Artajona | edición publicada en 1979 de la obra escrita por José María Jimeno Jurío",
+    "Q108804059": "Artajona MAGRAMA | estación meteorológica",
+    "Q125903878": "Artajona. Toponimia vasca = Artaxoa: euskal toponimia | edición publicada en 1999 de la obra escrita por José María Jimeno Jurío"
+   }
+  },
+  "Arteta": {
+   "category": "place",
+   "streets": [
+    "Calle Arteta"
+   ],
+   "candidates": {
+    "Q28658096": "Arteta | apellido",
+    "Q12254206": "Arteta | localidad y concejo de Navarra, España",
+    "Q12254208": "Arteta | despoblado español de Ezprogui (Navarra)",
+    "Q185572": "Mikel Arteta | futbolista y entrenador español | 1982-?",
+    "Q128601941": "ARTeta"
+   }
+  },
+  "Asunción de María": {
+   "category": "saint",
+   "streets": [
+    "Calle de La Asunción"
+   ],
+   "candidates": {
+    "Q162691": "Asunción de María | dogma de la fe católica que proclama que la madre de Jesucristo, al final de su vida terrenal, fue llevada en cuerpo y alma al Cielo",
+    "Q430277": "Asunción de María | cuadro de Andrea del Castagno",
+    "Q2067336": "Asunción de María | cuadro de Peter Paul Rubens",
+    "Q27971970": "Asunción de María | cuadro de Guercino",
+    "Q111075900": "Asunción de María",
+    "Q111075071": "Asunción de María",
+    "Q29838779": "Asunción de María | cuadro de Guido Reni"
+   }
+  },
+  "Atenas": {
+   "category": "place",
+   "streets": [
+    "Calle Atenas"
+   ],
+   "candidates": {
+    "Q1524": "Atenas | capital de Grecia",
+    "Q5710536": "Atenas | apellido",
+    "Q2406261": "Cantón de Atenas | cantón de Costa Rica",
+    "Q973817": "Atenas | distrito en el cantón de Atenas, provincia de Alajuela, Costa Rica",
+    "Q8558": "Juegos Olímpicos de Atenas 2004 | Juegos de verano de la vigésimo octava Olimpíada, en Atenas, Grecia",
+    "Q844930": "Antigua Atenas | ciudad estado de la Grecia clásica",
+    "Q142268634": "Atenas | barrio del municipio de Jinotepe, departamento de Carazo, Nicaragua"
+   }
+  },
+  "Beriáin": {
+   "category": "place",
+   "streets": [
+    "Calle Beriáin"
+   ],
+   "candidates": {
+    "Q820748": "Beriáin | municipio de Navarra, España",
+    "Q24012339": "Beriáin",
+    "Q3756086": "Sierra de San Donato | montaña de España",
+    "Q115499755": "Beriain | vértice geodésico en Uharte Arakil, España",
+    "Q12260957": "Juan Beriain |  | 1566-1633",
+    "Q109584446": "Fosa de Beriáin | fosa de la Guerra Civil Española en Navarra",
+    "Q126830444": "casa consistorial de Beriáin | edificio sede del Ayuntamiento de Beriáin"
+   }
+  },
+  "Bernardino Tirapu": {
+   "category": "person",
+   "streets": [
+    "Calle Bernardino Tirapu",
+    "Travesía Bernardino Tirapu"
+   ],
+   "candidates": {
+    "Q137806193": "Bernardino Tirapu |  | 1884-1964",
+    "Q25479192": "Calle Bernardino Tirapu"
+   }
+  },
+  "Berrioplano": {
+   "category": "place",
+   "streets": [
+    "Calle Berrioplano"
+   ],
+   "candidates": {
+    "Q1763760": "Berrioplano | municipio de Navarra, España",
+    "Q8247005": "Berrioplano | localidad y concejo de Navarra, España",
+    "Q120173191": "Berrioplano | capital del municipio homónimo de Navarra, España",
+    "Q126830447": "casa consistorial de Berrioplano | edificio sede del Ayuntamiento de Berrioplano"
+   }
+  },
+  "Berriozar": {
+   "category": "place",
+   "streets": [
+    "Calle Berriozar"
+   ],
+   "candidates": {
+    "Q1645776": "Berriozar | municipio de Navarra, España",
+    "Q24012340": "Berriozar",
+    "Q76761798": "Berriozar Club de Fútbol",
+    "Q22666874": "casa consistorial de Berriozar | edificio sede del Ayuntamiento de Berriozar",
+    "Q26694229": "alcalde de Berriozar | cargo político en España"
+   }
+  },
+  "Orden de los Hermanos Menores Capuchinos": {
+   "category": "other",
+   "streets": [
+    "Calle Capuchinos"
+   ],
+   "candidates": {
+    "Q124862": "Orden de Frailes Menores Capuchinos | orden religiosa católica"
+   }
+  },
+  "Virgen del Carmen": {
+   "category": "saint",
+   "streets": [
+    "Calle del Carmen"
+   ],
+   "candidates": {
+    "Q1065053": "Virgen del Carmen | advocación mariana",
+    "Q5644733": "Virgen del Carmen | barrio de Málaga, España",
+    "Q6163578": "Virgen del Carmen | barrio de la ciudad de Alicante (España)",
+    "Q63229864": "Virgen del Carmen | corregimiento de Panamá",
+    "Q137363282": "Virgen del Carmen | localidad peruana del distrito de San Antonio, Cañete, Lima",
+    "Q134289271": "Virgen del Carmen | localidad peruana de la provincia de Piura, Piura",
+    "Q136581332": "Virgen del Carmen | localidad peruana del distrito de Calango, Cañete, Lima"
+   }
+  },
+  "Cascante": {
+   "category": "place",
+   "streets": [
+    "Calle Cascante"
+   ],
+   "candidates": {
+    "Q36954105": "Cascante | apellido",
+    "Q986089": "Cascante | municipio de Navarra, España",
+    "Q34038": "cascada | lugar donde el agua fluye sobre una caída vertical en el curso de un río",
+    "Q101989641": "Cascante del Río | localidad turolense, capital del municipio homónimo",
+    "Q24012480": "Cascante",
+    "Q1652429": "Cascante del Río | municipio de la provincia de Teruel, España",
+    "Q2839512": "Cascante | partida rural de Villena (Alicante, España), situada al noreste de su término municipal, entre la Sierra de San Cristóbal"
+   }
+  },
+  "Cáseda": {
+   "category": "place",
+   "streets": [
+    "Calle Cáseda"
+   ],
+   "candidates": {
+    "Q1648512": "Cáseda | municipio de Navarra, España",
+    "Q24012479": "Cáseda",
+    "Q104590778": "Cáseda | apellido",
+    "Q108804378": "Cáseda | estación meteorológica",
+    "Q126830474": "casa consistorial de Cáseda | edificio sede del Ayuntamiento de Cáseda",
+    "Q29975825": "Cáseda | página de desambiguación de Wikimedia"
+   }
+  },
+  "Cataluña": {
+   "category": "place",
+   "streets": [
+    "Calle Cataluña"
+   ],
+   "candidates": {
+    "Q5705": "Cataluña | comunidad autónoma y nacionalidad de España",
+    "Q5758218": "Cataluña | fragata de la clase Baleares",
+    "Q15581": "Principado de Cataluña | estado medieval y moderno de la península de España (1173-1714)",
+    "Q20584189": "Cataluña | ciudad de Cuba",
+    "Q138837": "República Catalana | estado autoproclamado el 27 de octubre de 2017",
+    "Q51339415": "Cataluña | Crucero acorazado",
+    "Q5051356": "Cataluña | composición de Isaac Albéniz"
+   }
+  },
+  "Galar": {
+   "category": "place",
+   "streets": [
+    "Calle Cendea de Galar"
+   ],
+   "candidates": {
+    "Q53673392": "Galar | apellido",
+    "Q26218089": "Galar | pueblo de Indonesia",
+    "Q1752994": "Galar | municipio de Navarra, España",
+    "Q12136": "enfermedad | condición anormal que afecta el cuerpo de un organismo",
+    "Q61951161": "Galar | región de Pokémon",
+    "Q618779": "distinción | honor dado a una persona o grupo en reconocimiento a su mérito o excelencia en un campo",
+    "Q5874061": "Galar | localidad y concejo de Navarra, España"
+   }
+  },
+  "Olza": {
+   "category": "place",
+   "streets": [
+    "Calle Cendea de Olza",
+    "Travesía Cendea de Olza"
+   ],
+   "candidates": {
+    "Q55341690": "Olza | apellido",
+    "Q1020550": "Cendea de Olza | municipio de Navarra, España",
+    "Q16518534": "Olza",
+    "Q1331973": "Río Olza",
+    "Q18489698": "Olza",
+    "Q295351": "Olzai | comuna italiana",
+    "Q978872": "Olza | un pueblo en Polonia, en el voivodato de Silesia"
+   }
+  },
+  "Zizur": {
+   "category": "place",
+   "streets": [
+    "Calle Cendea de Zizur"
+   ],
+   "candidates": {
+    "Q978259": "Cendea de Cizur | municipio de Navarra, España",
+    "Q1228466": "Zizur Mayor | municipio de Navarra, España",
+    "Q641816": "Cizur Menor | localidad de Navarra, concejo de la Cendea de Cizur",
+    "Q1618316": "Cizúrquil | municipio de Guipúzcoa, España",
+    "Q12269380": "Cendea de Cizur",
+    "Q24002123": "Zizur Mayor | localidad de España",
+    "Q120172394": "Cizúrquil | capital del municipio homónimo de Tolosaldea, España"
+   }
+  },
+  "Sueca": {
+   "category": "place",
+   "streets": [
+    "Calle Ciudad de Sueca"
+   ],
+   "candidates": {
+    "Q1552240": "Sueca | municipio de la provincia de Valencia, España",
+    "Q23979400": "Sueca | localidad capital del municipio de Sueca, España",
+    "Q115510184": "Sueca | vértice geodésico en Sueca, España",
+    "Q36122268": "Distrito electoral de Sueca | distrito electoral para el Congreso de España entre 1871 y 1923",
+    "Q134514": "Suez | ciudad de Egipto",
+    "Q6053779": "Sueco Internacional del Año | premio sueco",
+    "Q111191662": "Sueca: paisatge, cultura i medi ambient | libro de no ficción"
+   }
+  },
+  "Compañía de Jesús": {
+   "category": "other",
+   "streets": [
+    "Calle Compañía",
+    "Plaza de la Compañía"
+   ],
+   "candidates": {
+    "Q36380": "Compañía de Jesús | orden católica de sacerdotes y hermanos fundada por Ignacio de Loyola y sus compañeros, aprobada por el papa Paulo III en 1540 y dedicada a la educación y las misiones en todo el mundo",
+    "Q3963809": "Orden Sagrada de la Compañía de Jesús | orden militar tardía del siglo XV",
+    "Q20100151": "Compañía de Jesús en Cataluña",
+    "Q16664775": "Compañía de Jesús en Paraguay",
+    "Q111465799": "Compañía de Jesús y de María",
+    "Q3075573": "iglesia de la Compañía | iglesia en Quito, Ecuador",
+    "Q18477618": "Compañía de Jesús en Brasil"
+   }
+  },
+  "Egüés": {
+   "category": "place",
+   "streets": [
+    "Calle Concejo de Egues"
+   ],
+   "candidates": {
+    "Q1627534": "Valle de Egüés | municipio de Navarra, España",
+    "Q8772647": "Egüés | localidad y concejo del Valle de Egüés en Navarra, España",
+    "Q36862662": "Egues | apellido",
+    "Q1891774": "Manuel de Egüés | compositor español del siglo XVII | 1654-1729",
+    "Q47116795": "A. Egües |  | ?-?"
+   }
+  },
+  "Elia": {
+   "category": "place",
+   "streets": [
+    "Calle Concejo de Elia"
+   ],
+   "candidates": {
+    "Q30079701": "Elia | nombre femenino",
+    "Q26772869": "Elia | apellido",
+    "Q18592733": "Elia | género de moluscos",
+    "Q50756521": "Elia",
+    "Q272968": "Velia | ciudad de la Antigüedad en la Magna Grecia",
+    "Q11878157": "Elias | nombre masculino",
+    "Q133507": "Elías | profeta hebreo"
+   }
+  },
+  "Ustárroz": {
+   "category": "place",
+   "streets": [
+    "Calle Concejo de Ustarroz"
+   ],
+   "candidates": {
+    "Q1647450": "Uztárroz | municipio de Navarra, España",
+    "Q59630023": "Ustarroz | apellido",
+    "Q9092075": "Ustárroz | localidad de España",
+    "Q142073175": "Ustarroz y Corrales | despacho de abogados penalistas en Madrid"
+   }
+  },
+  "Copenhague": {
+   "category": "place",
+   "streets": [
+    "Calle Copenhague"
+   ],
+   "candidates": {
+    "Q1748": "Copenhague | capital de Dinamarca",
+    "Q504125": "Copenhague | municipio de Dinamarca",
+    "Q849727": "Copenhague",
+    "Q105699374": "Copenhague",
+    "Q1561910": "Copenhaguen | obra de teatro de Michael Frayn",
+    "Q16249479": "Copenhague | película de 2014 dirigida por Mark Raso",
+    "Q838297": "Ópera de Copenhague"
+   }
+  },
+  "Cruz Roja": {
+   "category": "other",
+   "streets": [
+    "Calle Cruz Roja"
+   ],
+   "candidates": {
+    "Q7178": "Movimiento Internacional de la Cruz Roja y de la Media Luna Roja | movimiento humanitario mundial",
+    "Q20262556": "Cruz Roja",
+    "Q141514054": "Cruz Roja | barrio del municipio de Ciudad Antigua, departamento de Nueva Segovia, Nicaragua",
+    "Q77850064": "Cruz Roja Navarra | organización local de la Cruz Roja Española",
+    "Q104863859": "cruz roja",
+    "Q125912389": "Hospital de la Cruz Roja Española (Palma de Mallorca) | Hospital en España",
+    "Q470110": "Cruz Roja Americana | sociedad nacional de la Cruz Roja en Estados Unidos"
+   }
+  },
+  "Diego Salvá": {
+   "category": "person",
+   "streets": [
+    "Calle Diego Salvá"
+   ],
+   "candidates": {
+    "Q109327403": "Diego Salvá Lezaun | víctima del terrorismo de ETA | ?-2009",
+    "Q2890098": "Diego Salvatierra | futbolista argentino | 1980-?",
+    "Q20970473": "Diegu Corraine |  | 1949-?",
+    "Q23585833": "Diego Salvador Martinez Hernandez De La Cruz"
+   }
+  },
+  "Alexander Fleming": {
+   "category": "person",
+   "streets": [
+    "Calle del Doctor Alexander Fleming"
+   ],
+   "candidates": {
+    "Q37064": "Alexander Fleming | científico y médico británico | 1881-1955",
+    "Q4718860": "Alexander Fleming |  | 1824-1875",
+    "Q17518510": "Alexander Fleming | Escultura urbana en Oviedo, España",
+    "Q4718859": "Alexander Fleming | página de desambiguación de Wikimedia",
+    "Q91734196": "Alexander Fleming |  | ?-?",
+    "Q76285308": "Alexander Fleming |  | 1851-1896",
+    "Q75354615": "Alexander Fleming |  | 2004-?"
+   }
+  },
+  "Juan Huarte de San Juan": {
+   "category": "person",
+   "streets": [
+    "Calle Doctor Huarte"
+   ],
+   "candidates": {
+    "Q3091925": "Juan Huarte de San Juan | médico y filósofo español, precursor de la psicología (1529?-1588) | 1529-1588",
+    "Q125661136": "Juan Huarte de San Juan | obra escrita por Francisco Salinas Quijada",
+    "Q125661145": "Juan Huarte de San Juan | edición publicada en 1969 de la obra escrita por Francisco Salinas Quijada"
+   }
+  },
+  "José Alfonso": {
+   "category": "person",
+   "streets": [
+    "Calle Doctor José Alfonso"
+   ],
+   "candidates": {
+    "Q53632813": "José Alfonso | nombre masculino compuesto",
+    "Q2919445": "José Alfonso Cavada | juez y político chileno | 1832-1909",
+    "Q28549171": "José Alfonso Fuentes | organista compositor y maestro de capilla español (1867-1920) | 1867-1920",
+    "Q6291325": "José Alfonso Belloso y Sánchez | II Arzobispo de San Salvador entre 1926 y 1938 | 1873-1938",
+    "Q104849958": "Alfonso Alvarado | futbolista mexicano | 2000-?",
+    "Q58331742": "José Alfonso Leyva Rojas | Investigador y educador colombiano | ?-?",
+    "Q5937515": "José Alfonso Suárez del Real | político y periodista mexicano | 1953-?"
+   }
+  },
+  "Simón Blasco": {
+   "category": "person",
+   "streets": [
+    "Calle Doctor Simón Blasco"
+   ],
+   "candidates": {
+    "Q60691497": "Simón Blasco Salas | Médico, escritor y productor cinematográfico español 1885-1968 | 1885-1968"
+   }
+  },
+  "Antonio Simonena": {
+   "category": "person",
+   "streets": [
+    "Calle Doctor Simonena"
+   ],
+   "candidates": {
+    "Q58035552": "Antonio Simonena Zabalegui | médico español | 1861-1941"
+   }
+  },
+  "Levantamiento del 2 de mayo": {
+   "category": "event",
+   "streets": [
+    "Calle del Dos de Mayo"
+   ],
+   "candidates": {
+    "Q181146": "levantamiento del 2 de Mayo | rebelión que desembocará en la guerra de Independencia española que se produjo en 1808",
+    "Q125510129": "Recreación Histórica de Los Sucesos del 2 de Mayo"
+   }
+  },
+  "Estella": {
+   "category": "place",
+   "streets": [
+    "Calle Estella",
+    "Carretera Estella"
+   ],
+   "candidates": {
+    "Q646620": "Estella | municipio de Navarra (España)",
+    "Q20001788": "Estella | nombre femenino",
+    "Q37528183": "Estella | apellido",
+    "Q69031422": "Estella Matutes Juan | investigadora española | 1950-?",
+    "Q25349": "estella de mar | clase de equinodermos",
+    "Q115503392": "Estella | vértice geodésico en Ambel, España",
+    "Q24001318": "Estella | ciudad de Navarra"
+   }
+  },
+  "Etxalar": {
+   "category": "place",
+   "streets": [
+    "Calle Etxalar"
+   ],
+   "candidates": {
+    "Q923976": "Echalar | municipio de Navarra, España",
+    "Q108804387": "Etxalar | estación meteorológica",
+    "Q117244890": "Etxalar",
+    "Q26701029": "alcalde de Echalar | cargo político en España",
+    "Q96641635": "Etxalarko bideak",
+    "Q142084052": "Church of Etxalar"
+   }
+  },
+  "Etxarri Aranatz": {
+   "category": "place",
+   "streets": [
+    "Calle Etxarri Aranatz"
+   ],
+   "candidates": {
+    "Q1648046": "Echarri Aranaz | municipio de Navarra, España",
+    "Q107553820": "Mancomunidad de Servicios Sociales de la Zona Básica de Salud de Etxarri-Aranatz | mancomunidad de la provincia de Navarra, España",
+    "Q4464191": "estación de Echarri-Aranaz",
+    "Q109330971": "Ikastola Andra Mari | ikastola de Etxarri Aranatz",
+    "Q24012467": "Echarri Aranaz | capital del municipio homónimo de Navarra, España",
+    "Q108804023": "Etxarri-Aranatz GN | estación meteorológica"
+   }
+  },
+  "Extremadura": {
+   "category": "place",
+   "streets": [
+    "Calle Extremadura",
+    "Travesía Extremadura"
+   ],
+   "candidates": {
+    "Q5777": "Extremadura | comunidad autónoma de España",
+    "Q5797076": "Extremadura | fragata de la clase Baleares",
+    "Q5422290": "Extremadura | Vino de la Tierra, clasificación  de vinos españoles con indicación geográfica protegida",
+    "Q742117": "Estremadura | antigua provincia portuguesa (1936–1976)",
+    "Q5853675": "Extremadura castellana",
+    "Q994224": "Extremadura Unión Deportiva | club de fútbol español desaparecido",
+    "Q5401832": "Estremadura"
+   }
+  },
+  "Ezkaba": {
+   "category": "place",
+   "streets": [
+    "Calle Ezkaba",
+    "Plaza Ezkaba"
+   ],
+   "candidates": {
+    "Q12257712": "Ezcaba",
+    "Q1641808": "Ezcabarte | municipio de Navarra, España",
+    "Q12993259": "Monte Ezcaba | montaña de Navarra, España",
+    "Q2944644": "Ezcaba | barrio de Pamplona, España",
+    "Q134521740": "CPEIP Ansoain Ezkaba HLHIP | centro educativo en Ansoáin (España)",
+    "Q60648123": "sierra de Ezkaba | sierra montañosa de los Pirineos",
+    "Q26693870": "alcalde de Ezcabarte | cargo político en España"
+   }
+  },
+  "Francisco Bergamín": {
+   "category": "person",
+   "streets": [
+    "Calle Francisco Bergamín"
+   ],
+   "candidates": {
+    "Q5483186": "Francisco Bergamín García | político español | 1855-1937"
+   }
+  },
+  "José Chinchilla y Díez de Oñate": {
+   "category": "person",
+   "streets": [
+    "Calle General Chinchilla"
+   ],
+   "candidates": {
+    "Q5938979": "José Chinchilla | político y militar español | 1839-1899"
+   }
+  },
+  "Goizueta": {
+   "category": "place",
+   "streets": [
+    "Calle Goizueta"
+   ],
+   "candidates": {
+    "Q303366": "Goizueta | municipio de Navarra, España",
+    "Q96096271": "Goizueta | apellido",
+    "Q24012444": "Goizueta",
+    "Q22241727": "José María de Goizueta | escritor español | 1816-1884",
+    "Q108804392": "Goizueta | estación meteorológica",
+    "Q12253190": "Goizueta | municipio español",
+    "Q117244895": "Goizueta"
+   }
+  },
+  "Inge Morath": {
+   "category": "person",
+   "streets": [
+    "Calle Inge Morath"
+   ],
+   "candidates": {
+    "Q112033": "Inge Morath | fotógrafa austríaca | 1923-2002",
+    "Q131576317": "Inge Morath",
+    "Q3404823": "Premio Inge Morath",
+    "Q6031993": "Inge Morath Foundation",
+    "Q110312662": "Inge-Morath-Platz"
+   }
+  },
+  "Isaac Albéniz": {
+   "category": "person",
+   "streets": [
+    "Calle Isaac Albéniz"
+   ],
+   "candidates": {
+    "Q185812": "Isaac Albéniz | compositor y pianista español | 1860-1909",
+    "Q113664166": "Isaac Albéniz",
+    "Q56752982": "calle Isaac Albeniz | calle del departamento de Montevideo",
+    "Q141809321": "Isaac Albéniz y la difusión de la cultura española en París, a través del género epistolar",
+    "Q124627390": "Casa Isaac Albeniz 1-2 | edificio de Sestao"
+   }
+  },
+  "Jesús Guridi": {
+   "category": "person",
+   "streets": [
+    "Calle Jesús Guridi",
+    "Travesía Jesús Guridi"
+   ],
+   "candidates": {
+    "Q978147": "Jesús Guridi | compositor español | 1886-1961",
+    "Q110747496": "Jesús Guridi | monumento urbano de Madrid",
+    "Q30904242": "Conservatorio de Música Jesús Guridi | conservatorio de música en Vitoria, Álava, España"
+   }
+  },
+  "Joaquín Jarauta": {
+   "category": "person",
+   "streets": [
+    "Calle Joaquín Jarauta"
+   ],
+   "candidates": {
+    "Q16517774": "calle Joaquín Jarauta"
+   }
+  },
+  "José Alonso": {
+   "category": "person",
+   "streets": [
+    "Calle José Alonso"
+   ],
+   "candidates": {
+    "Q3393426": "José Alonso | político argentino | 1917-1970",
+    "Q16482774": "José Alonso | practicante de taekwondo español | 1901-?",
+    "Q6291343": "José Alonso | actor mexicano | 1945-?",
+    "Q9014008": "José Luis Alonso Mañés | director de teatro español. | 1924-1990",
+    "Q412842": "José Alonso | página de desambiguación de Wikimedia",
+    "Q42879688": "Jose Alonso |  | 1901-?",
+    "Q60218604": "Jose Alonso |  | ?-?"
+   }
+  },
+  "José Luis Prieto": {
+   "category": "person",
+   "streets": [
+    "Calle José Luis Prieto"
+   ],
+   "candidates": {
+    "Q18719891": "José Luis Prieto | taekwondista español | 1973-?",
+    "Q12391066": "José Luis Prieto | actor y escritor español | 1967-?",
+    "Q16646301": "José Luis Prieto |  | 1953-?",
+    "Q56488689": "Jose Luis Prieto |  | ?-?",
+    "Q109327110": "José Luis Prieto Gracia | víctima del terrorismo de ETA | ?-1981",
+    "Q136698590": "José Luis Prieto Arroyo | psicólogo, profesor universitario y escritor español, | 1954-2025",
+    "Q62630046": "J.L. Prieto |  | ?-?"
+   }
+  },
+  "Jose María Beobide": {
+   "category": "person",
+   "streets": [
+    "Calle Jose María Beobide"
+   ],
+   "candidates": {
+    "Q12260688": "Jose Maria Beobide | compositor español | 1882-1967"
+   }
+  },
+  "Juan de Tarazona": {
+   "category": "person",
+   "streets": [
+    "Calle Juan de Tarazona"
+   ],
+   "candidates": {
+    "Q9016164": "Juan de Tarazona | obispo católico | ?-1211"
+   }
+  },
+  "Londres": {
+   "category": "place",
+   "streets": [
+    "Calle Londres"
+   ],
+   "candidates": {
+    "Q84": "Londres | capital de Inglaterra y del Reino Unido",
+    "Q56245507": "Londres | apellido",
+    "Q8577": "Juegos Olímpicos de Londres 2012 | Juegos de verano de la trigésima Olimpíada, en Londres, Reino Unido",
+    "Q930973": "Londres | municipio situado en Belén, Catamarca, Argentina",
+    "Q35350392": "Londres",
+    "Q49427342": "Londres | mina en Junín, Perú",
+    "Q6669763": "Londres | distrito electoral del Parlamento Europeo"
+   }
+  },
+  "Lumbier": {
+   "category": "place",
+   "streets": [
+    "Calle Lumbier"
+   ],
+   "candidates": {
+    "Q584132": "Lumbier | municipio de Navarra, España",
+    "Q24012418": "Lumbier",
+    "Q108804049": "Lumbier INTIA | estación meteorológica",
+    "Q12259778": "Aerodromo de Lumbier",
+    "Q110369518": "casa consistorial de Lumbier | edificio sede del Ayuntamiento de Lumbier"
+   }
+  },
+  "Madres de Plaza de Mayo": {
+   "category": "other",
+   "streets": [
+    "Calle Madres de la Plaza de Mayo"
+   ],
+   "candidates": {
+    "Q727121": "Madres de Plaza de Mayo | asociación argentina formada durante la última dictadura militar",
+    "Q5841322": "Madres de Plaza de Mayo Línea Fundadora | ONG argentina dedicada a los derechos humanos",
+    "Q28664209": "Madres de Plaza de Mayo | Santa Fe",
+    "Q51290837": "Madres de Plaza de Mayo | página de desambiguación de Wikimedia"
+   }
+  },
+  "Madrid": {
+   "category": "place",
+   "streets": [
+    "Calle Madrid"
+   ],
+   "candidates": {
+    "Q2807": "Madrid | capital y ciudad más grande de España",
+    "Q37485027": "Madrid | apellido",
+    "Q6728617": "Madrid | circunscripción electoral del Congreso de los Diputados",
+    "Q58137354": "Madrid | circunscripción electoral del Senado de España",
+    "Q38602061": "Madrid | distrito electoral empleado para las elecciones al Congreso durante las Cortes de la Restauración Borbónica",
+    "Q155605": "Madrid | municipio de Filipinas en la provincia de Surigao del Sur",
+    "Q5756": "Comunidad de Madrid | comunidad autónoma de España"
+   }
+  },
+  "María Magdalena": {
+   "category": "saint",
+   "streets": [
+    "Calle Magdalena",
+    "Puente de la Magdalena"
+   ],
+   "candidates": {
+    "Q63070": "María Magdalena | personaje bíblico, santa y fiel discípula de Jesús de Nazareth",
+    "Q42305224": "María Magdalena | nombre femenino compuesto",
+    "Q10327080": "María Magdalena | película argentina",
+    "Q1896126": "Amigos de Jesús: María Magdalena | telefilme de 2000",
+    "Q27957924": "María Magdalena | película de 2018 dirigida por Garth Davis",
+    "Q242040": "María Magdalena de Pazzi | religiosa italiana y santa de la Iglesia católica | 1566-1607",
+    "Q26741600": "Maria Magdalena | cuadro de Guido Reni"
+   }
+  },
+  "Manuel de Falla": {
+   "category": "person",
+   "streets": [
+    "Calle Manuel de Falla"
+   ],
+   "candidates": {
+    "Q193283": "Manuel de Falla | compositor español | 1876-1946",
+    "Q580146": "Manuel de Falla | estación del metro de Madrid",
+    "Q28740170": "calle de Manuel de Falla | calle de Madrid",
+    "Q125312032": "Manuel de Falla (su obra para piano), 2ª edición. Y \"Noches en los jardines de España\" | edición publicada en 2001 de la obra escrita por Antonio Iglesias Álvarez",
+    "Q125311976": "Manuel de Falla (su obra para piano) | obra escrita por Antonio Iglesias Álvarez",
+    "Q125972520": "Manuel de Falla y el Cante jondo | obra escrita por Eduardo Molina Fajardo",
+    "Q125311998": "Manuel de Falla (su obra para piano) | edición publicada en 1983 de la obra escrita por Antonio Iglesias Álvarez"
+   }
+  },
+  "María Auxiliadora": {
+   "category": "saint",
+   "streets": [
+    "Calle María Auxiliadora"
+   ],
+   "candidates": {
+    "Q1895556": "María Auxilio de los Cristianos | advocación de la Virgen María",
+    "Q10884251": "María Auxiliadora | título dado a la Virgen María por los cristianos | ?-?",
+    "Q6003400": "María Auxiliadora | estación del Metro Lima y Callao, Perú",
+    "Q6781918": "María Auxiliadora",
+    "Q20245714": "María Auxiliadora | localidad en México",
+    "Q142338446": "María Auxiliadora | barrio del municipio de Niquinohomo, departamento de Masaya, Nicaragua",
+    "Q142985286": "María Auxiliadora | barrio del municipio de San Juan del Sur, departamento de Rivas, Nicaragua"
+   }
+  },
+  "María Lacunza": {
+   "category": "person",
+   "streets": [
+    "Calle María Lacunza"
+   ],
+   "candidates": {
+    "Q63797991": "María Lacunza Ezcurra | primera abogada navarra | 1900-1984"
+   }
+  },
+  "Mariano García": {
+   "category": "person",
+   "streets": [
+    "Calle Mariano García"
+   ],
+   "candidates": {
+    "Q57761278": "Mariano Garcia |  | 1901-?",
+    "Q136622911": "Mariano García | jugador de baloncesto argentino | 1986-?",
+    "Q61855401": "Mariano García García | atleta de medio fondo español | 1997-?",
+    "Q5997736": "Mariano García | periodista | 1980-?",
+    "Q37842224": "Mariano García-Arranz | investigador | ?-?",
+    "Q53171570": "Mariano Garcia | Cantautor y poeta argentino. | 1980-?",
+    "Q14088460": "Mariano García Sanz | político de España | ?-?"
+   }
+  },
+  "Martín de Zalba": {
+   "category": "person",
+   "streets": [
+    "Calle Martín de Zalba"
+   ],
+   "candidates": {
+    "Q938808": "Martín de Zalba | cardenal católico | 1337-1403",
+    "Q104028749": "Martín Sánchez Zalba | alto funcionario y notario del Reino de Navarra , es considerado como el autor de un texto largo arcaica en euskera , autor de una carta de Matxin Zalba | 1390-1446"
+   }
+  },
+  "Mendigorría": {
+   "category": "place",
+   "streets": [
+    "Calle Mendigorría"
+   ],
+   "candidates": {
+    "Q1648110": "Mendigorría | municipio de Navarra",
+    "Q136714317": "Mendigorria | localidad de Mendigorría, España",
+    "Q126830643": "casa consistorial de Mendigorria | edificio sede del Ayuntamiento de Mendigorria",
+    "Q3312369": "batalla de Mendigorría"
+   }
+  },
+  "Virgen de la Merced": {
+   "category": "saint",
+   "streets": [
+    "Calle de la Merced"
+   ],
+   "candidates": {
+    "Q176813": "Virgen de la Merced o de la Misericordia | advocación de la Virgen",
+    "Q23933235": "Virgen de la Merced | pintura de Antoni Viladomat",
+    "Q87203778": "Virgen de la Merced con dos mercedarios | cuadro de Francisco de Zurbarán",
+    "Q141433742": "Virgen de La Merced Ex Nº 653 | escuela primaria en Urundel, Argentina"
+   }
+  },
+  "Miranda de Arga": {
+   "category": "place",
+   "streets": [
+    "Calle Miranda de Arga"
+   ],
+   "candidates": {
+    "Q1641891": "Miranda de Arga | municipio de Navarra, España",
+    "Q24012407": "Miranda de Arga",
+    "Q108804414": "Miranda de Arga | estación meteorológica",
+    "Q108804061": "Miranda de Arga MAGRAMA | estación meteorológica",
+    "Q113170796": "Palacio de los Colomo | edificio sede del Ayuntamiento de Miranda de Arga"
+   }
+  },
+  "Velate": {
+   "category": "place",
+   "streets": [
+    "Calle Monasterio de Belate"
+   ],
+   "candidates": {
+    "Q13101297": "Velate",
+    "Q13101300": "Velate",
+    "Q4025215": "Velates | género de moluscos",
+    "Q106299922": "Velates perversus",
+    "Q107310105": "Velatella",
+    "Q110463421": "puerto de Belate | puerto de montaña en Navarra, situado entre Ulzama y Baztán",
+    "Q19368528": "Torre di Velate"
+   }
+  },
+  "Monasterio de Santa Eulalia": {
+   "category": "place",
+   "streets": [
+    "Calle Monasterio de Santa Eulalia"
+   ],
+   "candidates": {
+    "Q20876401": "Monasterio de Santa Eulalia del Campo"
+   }
+  },
+  "Alaiz": {
+   "category": "place",
+   "streets": [
+    "Calle Monte Alaiz"
+   ],
+   "candidates": {
+    "Q57754586": "Alaiz | apellido",
+    "Q119917354": "Aláiz | apellido",
+    "Q2986655": "Alaiza Pashkievich |  | 1876-1916",
+    "Q52046049": "Alaize | apellido",
+    "Q2744568": "Alaiza | concejo de Iruraiz-Gauna, País Vasco, España",
+    "Q13029085": "Alaizbierh | lago de Bielorrusia",
+    "Q101499909": "Alaizette de Bagarris |  | ?-?"
+   }
+  },
+  "Astobizkar": {
+   "category": "place",
+   "streets": [
+    "Calle Monte Astobizkar"
+   ],
+   "candidates": {
+    "Q66121916": "Astobizkar 1 | monumento megalítico en Navarra, Bien de Interés Cultural y patrimonio arqueológico protegido",
+    "Q66121917": "Astobizkar 2 | monumento megalítico en Navarra, Bien de Interés Cultural y patrimonio arqueológico protegido"
+   }
+  },
+  "Campamento": {
+   "category": "place",
+   "streets": [
+    "Calle Monte Campamento"
+   ],
+   "candidates": {
+    "Q546011": "Campamento | Municipio colombiano del departamento de Antioquia",
+    "Q2481364": "Campamento | estación de Metro en Madrid, España",
+    "Q2394161": "Campamento | municipio de Honduras",
+    "Q1198413": "campamento militar | instalación temporal o definitiva destinada al alojamiento de tropas",
+    "Q31169": "Campamento | barrio administrativo de Madrid (105)",
+    "Q455550": "acampada | actividad humana que consiste en colocar una vivienda temporal en un lugar con el fin de habitarla",
+    "Q2876732": "Campamento"
+   }
+  },
+  "Batalla de Las Navas de Tolosa": {
+   "category": "event",
+   "streets": [
+    "Calle Navas de Tolosa"
+   ],
+   "candidates": {
+    "Q219697": "batalla de Las Navas de Tolosa | batalla acaecida en 1212 entre los ejércitos cristianos de la península ibérica y los ejércitos musulmanes del Imperio almohade en Santa Elena",
+    "Q26767131": "Batalla de Las Navas de Tolosa | cuadro de Francisco de Paula Van Halen"
+   }
+  },
+  "Noáin": {
+   "category": "place",
+   "streets": [
+    "Calle Noáin"
+   ],
+   "candidates": {
+    "Q1648807": "Valle de Elorz | municipio de Navarra, España",
+    "Q12264880": "Noáin | localidad de Navarra, España",
+    "Q120172922": "Noáin | capital del municipio homónimo de Cuenca de Pamplona, España",
+    "Q107553813": "Mancomunidad de Servicios Sociales de Base de la Zona de Noáin | mancomunidad de la provincia de Navarra, España",
+    "Q12264882": "estación de Noáin | estación de ferrocarril en Valle de Elorz, España",
+    "Q22666781": "casa consistorial de Noáin (Valle de Elorz) | edificio sede del Ayuntamiento de Noáin (Valle de Elorz)",
+    "Q141847320": "Noains"
+   }
+  },
+  "Virgen de las Nieves": {
+   "category": "saint",
+   "streets": [
+    "Calle Nuestra Señora de las Nieves"
+   ],
+   "candidates": {
+    "Q263827": "Virgen de las Nieves | advocación mariana",
+    "Q108128608": "SL-A 238 | sendero local homologado de Andalucía, España",
+    "Q25412039": "Virgen de las Nieves",
+    "Q6163551": "Virgen de las Nieves (Agaete)",
+    "Q6163555": "Virgen de las Nieves (Chinchilla de Montearagón)"
+   }
+  },
+  "Pau": {
+   "category": "place",
+   "streets": [
+    "Calle Pau"
+   ],
+   "candidates": {
+    "Q132671": "Pau | ciudad del sur de Francia",
+    "Q429542": "Pau | nombre masculino",
+    "Q25680539": "Pau | apellido",
+    "Q1138524": "Pauly-Wissowa | enciclopedia alemana",
+    "Q11799": "Pau | municipio español de la comarca del Alto Ampurdán en la provincia de Gerona",
+    "Q12503808": "Pau | pueblo de Indonesia",
+    "Q24024948": "Pau | localidad de Pau, España"
+   }
+  },
+  "Pedro de Alejandría": {
+   "category": "person",
+   "streets": [
+    "Calle Pedro de Alejandría"
+   ],
+   "candidates": {
+    "Q365927": "Pedro de Alejandría |  | 300-311"
+   }
+  },
+  "Pedro I de Aragón": {
+   "category": "person",
+   "streets": [
+    "Calle de Pedro I"
+   ],
+   "candidates": {
+    "Q379748": "Pedro I de Aragón y Pamplona | Rey de Aragón (1094-1104) | 1068-1104"
+   }
+  },
+  "Enrique Zubiri": {
+   "category": "person",
+   "streets": [
+    "Calle Pintor Zubiri"
+   ],
+   "candidates": {
+    "Q12256878": "Enrike Zubiri | pintor y escritor español (1868-1943) | 1868-1943"
+   }
+  },
+  "Plazaola": {
+   "category": "place",
+   "streets": [
+    "Calle Plazaola",
+    "Puente del Plazaola",
+    "Travesía del Plazaola"
+   ],
+   "candidates": {
+    "Q110940566": "Plazaola | apellido",
+    "Q12895549": "Plazaola | localidad de La Habana (Cuba)",
+    "Q12266037": "Plazaola | localidad de Berástegui (España)",
+    "Q103495148": "Plazaola | estación de ferrocarril en Leiza (España)",
+    "Q8961472": "ferrocarril Pamplona-San Sebastián | línea férrea entre Pamplona y San Sebastián (España)",
+    "Q96641581": "Plazaolako tren zaharraren arrastoan",
+    "Q12266040": "pasarela del Plazaola | puente en Pamplona (España)"
+   }
+  },
+  "Ramona Zapatero Zapatel": {
+   "category": "person",
+   "streets": [
+    "Calle de Ramona Zapatero Zapatel"
+   ],
+   "candidates": {
+    "Q124704606": "Ramona Zapatero Zapatel | empresaria española | ?-?"
+   }
+  },
+  "Agustinas recoletas": {
+   "category": "other",
+   "streets": [
+    "Calle de las Recoletas",
+    "Plaza de las Recoletas"
+   ],
+   "candidates": {
+    "Q3977146": "Orden de Monjas Agustinas Recoletas | orden religiosa católica femenina",
+    "Q3977144": "Agustinas Recoletas del Corazón de Jesús | congregación religiosa católica",
+    "Q16552501": "Convento de Agustinas Recoletas | Edificio protegido en Pamplona",
+    "Q25400137": "Agustinas Recoletas | página de desambiguación de Wikimedia"
+   }
+  },
+  "Río Altzania": {
+   "category": "place",
+   "streets": [
+    "Calle Río Altzania"
+   ],
+   "candidates": {
+    "Q95610629": "río Alzania | río del País Vasco"
+   }
+  },
+  "Río Araxes": {
+   "category": "place",
+   "streets": [
+    "Calle Río Araxes"
+   ],
+   "candidates": {
+    "Q2859595": "Río Araxes | río en España"
+   }
+  },
+  "Río Bidasoa": {
+   "category": "place",
+   "streets": [
+    "Calle Río Bidasoa"
+   ],
+   "candidates": {
+    "Q128441972": "Río Bidasoa",
+    "Q14352": "Bidasoa | río en el norte de España"
+   }
+  },
+  "Río Ega": {
+   "category": "place",
+   "streets": [
+    "Calle Río Ega"
+   ],
+   "candidates": {
+    "Q20348": "Ega | río de España",
+    "Q50948282": "Río Ega-Berron | lugar de importancia comunitaria en Álava (España)",
+    "Q10361876": "Ega | río de Portugal",
+    "Q117007108": "río Oquendo | río de Álava",
+    "Q29409372": "Rio Ega | página de desambiguación de Wikimedia"
+   }
+  },
+  "La Rioja": {
+   "category": "place",
+   "streets": [
+    "Calle de La Rioja"
+   ],
+   "candidates": {
+    "Q44236": "La Rioja | capital de la provincia de La Rioja, Argentina",
+    "Q5727": "La Rioja | comunidad autónoma de España",
+    "Q6464884": "La Rioja | circunscripción electoral",
+    "Q44796": "Provincia de La Rioja | provincia de Argentina",
+    "Q5965110": "La Rioja | periódico",
+    "Q142338691": "La Rioja | barrio del municipio de Managua, departamento de Managua, Nicaragua",
+    "Q58214151": "La Rioja | circunscripción electoral del Senado de España"
+   }
+  },
+  "Río Sadar": {
+   "category": "place",
+   "streets": [
+    "Calle Sadar"
+   ],
+   "candidates": {
+    "Q3756028": "Río Sadar | río de España"
+   }
+  },
+  "Agustín de Hipona": {
+   "category": "saint",
+   "streets": [
+    "Calle San Agustín"
+   ],
+   "candidates": {
+    "Q8018": "Agustín de Hipona | filósofo, teólogo y obispo romano | 354-430",
+    "Q110942807": "Agustín de Hipona | cuadro de Miguel del Prado",
+    "Q140414108": "Agustín de Hipona | escuela secundaria en Campana, Argentina",
+    "Q141975977": "Agustín de Hipona | 1974 Capánaga, Victorino (1897-1983)",
+    "Q140279993": "Agustín de Hipona | escuela primaria en Campana, Argentina",
+    "Q141978208": "Agustín de Hipona : vida, escritos, legado histórico | 2022 Grossi, Vittorino"
+   }
+  },
+  "Alberto Magno": {
+   "category": "saint",
+   "streets": [
+    "Calle San Alberto Magno"
+   ],
+   "candidates": {
+    "Q60059": "Alberto Magno | obispo y doctor de la Iglesia, teólogo, filósofo y polímata medieval alemán | 1200-1280",
+    "Q2639389": "Alberto Magnone | músico uruguayo | 1946-?",
+    "Q946160": "Alberto Romero Rivera | activista español | 1935-1997",
+    "Q24450306": "Alberto Magno da Rocha |  | 1864-1913",
+    "Q113001245": "Alberto Magnolfi |  | 1944-?",
+    "Q9062227": "Premio Alberto Magno | Premio Alberto Magno de relatos de ciencia ficción o fantasía",
+    "Q134605698": "Alberto Collantes Osorio | profesor peruano | ?-?"
+   }
+  },
+  "Antonio Abad": {
+   "category": "saint",
+   "streets": [
+    "Calle San Antón"
+   ],
+   "candidates": {
+    "Q170547": "Antonio Abad | monje cristiano fundador del movimiento eremítico | 251-357",
+    "Q3948774": "Antonio Abad | cuadro de Pontormo",
+    "Q5697668": "Antonio Abad | escritor español | 1949-?",
+    "Q63093268": "Antonio Abad | m. s. XVII - 18.VI.1712 | ?-1712",
+    "Q2612557": "Antonio M. Abad |  | 1894-1970",
+    "Q57179139": "Antonio Abad Somovilla |  | ?-?",
+    "Q42948342": "Antonio Abad-Fuentes |  | ?-?"
+   }
+  },
+  "Antonio de Padua": {
+   "category": "saint",
+   "streets": [
+    "Calle San Antonio"
+   ],
+   "candidates": {
+    "Q167477": "Antonio de Padua | sacerdote y teólogo portugués | 1195-1231",
+    "Q8201121": "Antonio Altadill | escritor, periodista y político español | 1828-1880",
+    "Q44366675": "Antonio de Padua Mansur |  | ?-?",
+    "Q65962554": "San Antonio de Padua | pintura de Antonio del Castillo",
+    "Q16975105": "Antonio de Padua | película de 1949 dirigida por Pietro Francisci",
+    "Q90644338": "Antonio de Pádua Serafim |  | ?-?",
+    "Q16492150": "Antônio de Pádua Sales | político brasileño | 1860-1957"
+   }
+  },
+  "Blas de Sebaste": {
+   "category": "saint",
+   "streets": [
+    "Calle San Blas",
+    "Plaza San Blas",
+    "Travesía San Blas"
+   ],
+   "candidates": {
+    "Q151967": "Blas de Sebaste | santo cristiano, obispo y mártir | 300-316"
+   }
+  },
+  "Cosme y Damián": {
+   "category": "saint",
+   "streets": [
+    "Calle San Cosme y San Damián"
+   ],
+   "candidates": {
+    "Q76486": "Cosme y Damián | santos de la Iglesia Católica",
+    "Q127696136": "Cosme y Damián, \"médicos de Cristo\" | obra escrita por Carlos Ros Carballar",
+    "Q127696137": "Cosme y Damián, \"médicos de Cristo\" | edición publicada en 2008 de la obra escrita por Carlos Ros Carballar"
+   }
+  },
+  "Cristóbal de Licia": {
+   "category": "saint",
+   "streets": [
+    "Calle San Cristóbal"
+   ],
+   "candidates": {
+    "Q193507": "Cristóbal de Licia | Figura legendaria venerada por varias confesiones cristianas como mártir y santo",
+    "Q64515623": "Cristóbal de Licia | cuadro de Lucas Cranach el Viejo",
+    "Q116962318": "Cristóbal de Licia"
+   }
+  },
+  "Francisco de Asís": {
+   "category": "saint",
+   "streets": [
+    "Calle San Francisco",
+    "Plaza San Francisco"
+   ],
+   "candidates": {
+    "Q47393602": "Francisco de Asís | nombre masculino",
+    "Q676555": "Francisco de Asís | fundador de la Orden de los Franciscanos | 1182-1226",
+    "Q356522": "Francisco de Asís de Borbón | rey consorte de España (1846-1868) | 1822-1902",
+    "Q575068": "Francisco de Asís | película de 1961 dirigida por Michael Curtiz",
+    "Q5867841": "Francisco de Asís (1853)",
+    "Q5867838": "Francisco de Asís (1851)",
+    "Q1236051": "Francisco Asenjo Barbieri | compositor español | 1823-1894"
+   }
+  },
+  "Guillermo de Aquitania": {
+   "category": "saint",
+   "streets": [
+    "Calle San Guillén"
+   ],
+   "candidates": {
+    "Q714931": "Guillermo I de Tolosa | Conde de Toulouse y santo | ?-813",
+    "Q15733160": "Guillermo de Aquitania | página de desambiguación de Wikimedia"
+   }
+  },
+  "Juan Bosco": {
+   "category": "saint",
+   "streets": [
+    "Calle San Juan Bosco",
+    "Travesía San Juan Bosco"
+   ],
+   "candidates": {
+    "Q146183": "Juan Bosco | sacerdote, educador, escritor italiano del siglo XIX, fundador de la Congregación Salesiana | 1815-1888",
+    "Q28227689": "Juan Bosco | futbolista mexicano | 1935-?",
+    "Q5947970": "Juan Bosco | cantautor español | 1973-?",
+    "Q6300292": "Juan Bosco Maino Canales | víctima de la dictadura militar de Augusto Pinochet | 1949-1976",
+    "Q107377408": "Juan Bosco Giménez Soriano | diplomatico español | ?-?",
+    "Q93224212": "Juan Bosco Amores |  | 1954-?",
+    "Q55769547": "Juan Bosco Modesto Paz Camps |  | 1933-2015"
+   }
+  },
+  "Juan de Dios": {
+   "category": "saint",
+   "streets": [
+    "Calle San Juan de Dios"
+   ],
+   "candidates": {
+    "Q38189038": "Juan de Dios | nombre masculino",
+    "Q320171": "Juan de Dios | santo patrono de los enfermos | 1495-1550",
+    "Q68868084": "Juan de Dios | arzobispo católico | ?-1506",
+    "Q57403768": "Juan de Dios Luna |  | ?-?",
+    "Q3134363": "Juan de Dios Ramírez Heredia | político español | 1942-?",
+    "Q55187940": "Juan de Dios Alche |  | ?-?",
+    "Q2467902": "Juan de Dios Filiberto | músico argentino | 1885-1964"
+   }
+  },
+  "Lorenzo de Roma": {
+   "category": "saint",
+   "streets": [
+    "Calle San Lorenzo"
+   ],
+   "candidates": {
+    "Q17590": "Lorenzo de Roma | diácono romano, mártir y santo de la Iglesia católica | 225-258"
+   }
+  },
+  "Arcángel Miguel": {
+   "category": "saint",
+   "streets": [
+    "Calle de San Miguel",
+    "Colonia San Miguel"
+   ],
+   "candidates": {
+    "Q45581": "Arcángel Miguel | personaje de las religiones abrahámicas",
+    "Q5186087": "San Miguel | concepto religioso en la Iglesia Católica",
+    "Q3308818": "Arcángel Miguel (Supernatural) | personaje ficticio del \"universo Sobrenatural\""
+   }
+  },
+  "Nicolás de Bari": {
+   "category": "saint",
+   "streets": [
+    "Calle de San Nicolás",
+    "Plaza de San Nicolás",
+    "Rincón de San Nicolás"
+   ],
+   "candidates": {
+    "Q44269": "Nicolás de Bari | santo católico | 250-350",
+    "Q29119638": "San Nicolás | Pintura de retablo ilustrando la leyenda de los tres niños, alegoría de los marinos salvados del hundimiento.",
+    "Q6042281": "Nicolás Hermoza | militar peruano | 1934-?",
+    "Q15493126": "Paul Barillon | diplomático francés | 1630-1691"
+   }
+  },
+  "Roque de Montpellier": {
+   "category": "saint",
+   "streets": [
+    "Calle San Roque"
+   ],
+   "candidates": {
+    "Q152457": "Roque de Montpellier | santo cristiano | 1295-1327"
+   }
+  },
+  "Saturnino de Tolosa": {
+   "category": "saint",
+   "streets": [
+    "Calle San Saturnino"
+   ],
+   "candidates": {
+    "Q512156": "Saturnino de Tolosa |  | 300-257"
+   }
+  },
+  "Sancho Ramírez": {
+   "category": "person",
+   "streets": [
+    "Calle Sancho Ramírez"
+   ],
+   "candidates": {
+    "Q344802": "Sancho Ramírez de Aragón y Pamplona | Rey de Aragón (1063-1094) | 1045-1094",
+    "Q6119844": "Sancho Ramírez (conde) | hijo natural del rey Ramiro I de Aragón y de Amuña de Barbenuta | 1040-1001",
+    "Q107264040": "Acuartelamiento \"Sancho Ramírez\" | instalación militar en la ciudad de Huesca",
+    "Q2579924": "Sancho Ramírez de Viguera |  | ?-1002",
+    "Q3471700": "Sancho Ramirez | página de desambiguación de Wikimedia",
+    "Q134521745": "CPEIP Arguedas Sancho Ramírez | centro educativo en Arguedas (España)"
+   }
+  },
+  "Alodia y Nunilo": {
+   "category": "saint",
+   "streets": [
+    "Calle de Santa Alodia",
+    "Calle de Santa Nunila"
+   ],
+   "candidates": {
+    "Q2667038": "Alodia y Nunilo | hermanas mártires y santas católicas"
+   }
+  },
+  "Engracia de Zaragoza": {
+   "category": "saint",
+   "streets": [
+    "Calle Santa Engracia",
+    "Puente de Santa Engracia",
+    "Travesía de Santa Engracia"
+   ],
+   "candidates": {
+    "Q32313": "Engracia de Zaragoza | santa y mártir del siglo III | 201-303",
+    "Q61910145": "Engracia de Zaragoza | cuadro de Bartolomé Bermejo"
+   }
+  },
+  "Lucía de Siracusa": {
+   "category": "saint",
+   "streets": [
+    "Calle de Santa Lucía",
+    "Paseo de Santa Lucía",
+    "Santa Luzia Aldapa kalea"
+   ],
+   "candidates": {
+    "Q183240": "Lucía de Siracusa | mártir cristiana | 283-304"
+   }
+  },
+  "Marta de Betania": {
+   "category": "saint",
+   "streets": [
+    "Calle Santa Marta"
+   ],
+   "candidates": {
+    "Q232453": "Marta de Betania | personaje bíblico"
+   }
+  },
+  "Santesteban": {
+   "category": "place",
+   "streets": [
+    "Calle Santesteban"
+   ],
+   "candidates": {
+    "Q52063274": "Santesteban | apellido",
+    "Q1647359": "Santesteban | municipio de Navarra, España",
+    "Q24012370": "Doneztebe/Santesteban | localidad en el municipio de Doneztebe/Santesteban, Navarra",
+    "Q117244888": "Santesteban",
+    "Q66060008": "Santesteban, 26 | edificios del Camino de Santiago en Tiebas-Muruarte de Reta",
+    "Q115799388": "Santesteban",
+    "Q135935175": "Santesteban de la Solana | Valle histórico de Navarra en la Merindad de Estella"
+   }
+  },
+  "Domingo de Guzmán": {
+   "category": "saint",
+   "streets": [
+    "Calle de Santo Domingo"
+   ],
+   "candidates": {
+    "Q44091": "Domingo de Guzmán | religioso español y santo de la Iglesia católica | 1174-1221",
+    "Q112262983": "Domingo de Guzmán | nombre masculino",
+    "Q10268140": "Domingo de Guzmán el Bueno y Marañón |  | ?-?",
+    "Q14047147": "Domingo de Guzmán Sanz Arranz | político de España | ?-?",
+    "Q23942976": "Domingo de Guzmán María de Alboraya | capuchino y beato español | 1872-1936",
+    "Q115036240": "Domingo de Guzmán Álvarez Ruiz de Viñaspre | político español | 1924-?"
+   }
+  },
+  "Santos Ángel de Ochandátegui": {
+   "category": "person",
+   "streets": [
+    "Calle Santos A. Ochandategui"
+   ],
+   "candidates": {
+    "Q6121462": "Santos Ángel de Ochandátegui |  | 1749-1803"
+   }
+  },
+  "Sarriés": {
+   "category": "place",
+   "streets": [
+    "Calle Sarriés"
+   ],
+   "candidates": {
+    "Q1959105": "Sarriés | municipio de Navarra, España",
+    "Q9641": "Saracens | equipo inglés de rugby",
+    "Q120173542": "Sarriés | capital del municipio homónimo de Navarra, España",
+    "Q12267109": "Sarriés | concejo y localidad española del municipio del mismo nombre, en Navarra",
+    "Q15881708": "Sarrieshut, 't Zandt",
+    "Q19507517": "Sarriesweg",
+    "Q126830729": "casa consistorial de Sarriés | edificio sede del Ayuntamiento de Sarriés"
+   }
+  },
+  "Serafín Olave": {
+   "category": "person",
+   "streets": [
+    "Calle Serafín Olave"
+   ],
+   "candidates": {
+    "Q9076093": "Serafín Olave | político y militar | 1831-1884"
+   }
+  },
+  "Tafalla": {
+   "category": "place",
+   "streets": [
+    "Calle Tafalla",
+    "Travesía de Tafalla"
+   ],
+   "candidates": {
+    "Q820224": "Tafalla | municipio de Navarra, España",
+    "Q37246345": "Tafalla | apellido",
+    "Q7674920": "Tafalla | género de insectos",
+    "Q24012365": "Tafalla",
+    "Q2606827": "Tafalla",
+    "Q6455984": "Juan José Tafalla Navascués | Farmaceutico español | 1755-1811",
+    "Q7205639": "Plusiodonta | género de insectos"
+   }
+  },
+  "Torralba del Río": {
+   "category": "place",
+   "streets": [
+    "Calle Torralba del Río"
+   ],
+   "candidates": {
+    "Q592638": "Torralba del Río | municipio de Navarra, España",
+    "Q120171110": "Torralba del Río | capital del municipio homónimo de Navarra, España",
+    "Q12268075": "Torralba del Río | localidad de Navarra, España",
+    "Q126830744": "casa consistorial de Torralba del Río | edificio sede del Ayuntamiento de Torralba del Río",
+    "Q20492733": "Conjunto amurallado de Torralba del Río | bien de interés cultural",
+    "Q26698883": "alcalde de Torralba del Río | cargo político en España"
+   }
+  },
+  "Trinidad Fernández Arenas": {
+   "category": "person",
+   "streets": [
+    "Calle Trinidad Fernández Arenas"
+   ],
+   "candidates": {
+    "Q25479917": "Calle Trinidad Fernández Arenas (Pamplona) | calle en Pamplona (España)"
+   }
+  },
+  "Tudela": {
+   "category": "place",
+   "streets": [
+    "Calle Tudela"
+   ],
+   "candidates": {
+    "Q244747": "Tudela | municipio de Navarra, España",
+    "Q27941285": "Tudela | apellido",
+    "Q316564": "Tudela | municipio de Filipinas en la provincia de Cebú",
+    "Q196248": "Tudela de Misamis | municipio de Filipinas en la provincia de Misamis Occidental",
+    "Q23991293": "Tudela",
+    "Q74248625": "Tudela | antiguo concejo de Asturias ya desaparecido",
+    "Q18785958": "Tudela | barangay de Filipinas en el municipio de Araceli, Palawan"
+   }
+  },
+  "Uharte Arakil": {
+   "category": "place",
+   "streets": [
+    "Calle Uharte Arakil"
+   ],
+   "candidates": {
+    "Q1647888": "Huarte-Araquil | municipio de Navarra, España",
+    "Q120172876": "Huarte-Araquil | capital del municipio homónimo de Navarra, España",
+    "Q4464145": "estación de Huarte-Araquil",
+    "Q26694474": "alcalde de Huarte-Araquil | cargo político en España",
+    "Q66084452": "Iglesia parroquial de Huarte-Araquil",
+    "Q12268523": "accidente del intercity Miguel de Unamuno | accidente ferroviario de 1997 en la frontera entre España y Francia"
+   }
+  },
+  "Universidad de Navarra": {
+   "category": "place",
+   "streets": [
+    "Calle Universidad"
+   ],
+   "candidates": {
+    "Q926068": "Universidad de Navarra | universidad privada sin ánimo de lucro en Pamplona, España",
+    "Q3179598": "Universidad Pública de Navarra | universidad pública española",
+    "Q5838930": "Escuela Técnica Superior de Arquitectura (Universidad de Navarra) | centro de la Universidad de Navarra",
+    "Q118836063": "Facultad de Derecho Canónico de la Universidad de Navarra",
+    "Q118402462": "Facultad de Teología de la Universidad de Navarra",
+    "Q5428945": "Facultad de Ciencias Económicas y Empresariales (Universidad de Navarra) | centro de la Universidad de Navarra",
+    "Q74543390": "Servicio de Publicaciones de la Universidad de Navarra"
+   }
+  },
+  "Urroz": {
+   "category": "place",
+   "streets": [
+    "Calle Urroz"
+   ],
+   "candidates": {
+    "Q28033676": "Urroz | apellido",
+    "Q1648004": "Urroz Villa | municipio de Navarra, España",
+    "Q1647396": "Urroz de Santesteban | municipio de Navarra, España",
+    "Q120172847": "Urroz de Santesteban | capital del municipio homónimo de Navarra, España",
+    "Q24012356": "Urroz-Villa | capital del municipio homónimo de Navarra, España",
+    "Q109329443": "casa consistorial de Urroz-Villa | edificio sede del Ayuntamiento de Urroz-Villa",
+    "Q126830770": "casa consistorial de Urroz de Santesteban | edificio sede del Ayuntamiento de Urroz de Santesteban"
+   }
+  },
+  "Urzainqui": {
+   "category": "place",
+   "streets": [
+    "Calle Urzainqui"
+   ],
+   "candidates": {
+    "Q59631604": "Urzainqui | apellido",
+    "Q1648019": "Urzainqui | municipio de Navarra, España",
+    "Q24012355": "Urzainqui | localidad española",
+    "Q108804431": "Urzainqui | estación meteorológica",
+    "Q25476017": "casa consistorial de Urzainqui | edificio sede del Ayuntamiento de Urzainqui"
+   }
+  },
+  "Baztán": {
+   "category": "place",
+   "streets": [
+    "Calle Valle de Baztán"
+   ],
+   "candidates": {
+    "Q641755": "Baztán | municipio de Navarra, España",
+    "Q379170": "Baztán | comarca de Navarra, España",
+    "Q19947839": "Baztán | película de 2012",
+    "Q4875240": "Baztán | río de España",
+    "Q66383014": "Kepa Arizmendi | pintor español | 1958-2009",
+    "Q120171210": "Baztán | capital del municipio homónimo de Navarra, España",
+    "Q12214": "viruela | enfermedad infecciosa"
+   }
+  },
+  "Valle de Yerri": {
+   "category": "place",
+   "streets": [
+    "Calle Valle de Yerri"
+   ],
+   "candidates": {
+    "Q1133148": "Valle de Yerri | municipio de Navarra, España",
+    "Q8204489": "Arizala | localidad de España",
+    "Q126830778": "casa consistorial de Valle de Yerri | edificio sede del Ayuntamiento de Valle de Yerri"
+   }
+  },
+  "Valtierra": {
+   "category": "place",
+   "streets": [
+    "Calle Valtierra"
+   ],
+   "candidates": {
+    "Q37503797": "Valtierra | apellido",
+    "Q1751469": "Valtierra | municipio de Navarra, España",
+    "Q24012352": "Valtierra",
+    "Q2890297": "Batalla de Valtierra | 1110",
+    "Q6159387": "Valtierra de Riopisuerga | localidad de España",
+    "Q49869072": "Valtierra",
+    "Q6159386": "Valtierra de Albacastro | localidad de Rebolledo de la Torre, España"
+   }
+  },
+  "Ventura Rodríguez": {
+   "category": "person",
+   "streets": [
+    "Calle Ventura Rodríguez"
+   ],
+   "candidates": {
+    "Q2378663": "Ventura Rodríguez | estación de metro de Madrid",
+    "Q2565889": "Ventura Rodríguez | arquitecto español | 1717-1785",
+    "Q28016771": "calle de Ventura Rodríguez | calle de Madrid",
+    "Q80524197": "Ventura Rodriguez Lugo | investigador | ?-?"
+   }
+  },
+  "Zuasti": {
+   "category": "place",
+   "streets": [
+    "Calle Zuasti"
+   ],
+   "candidates": {
+    "Q6171873": "Zuasti | localidad de España",
+    "Q110140450": "Zuasti | señorío del valle de Lónguida",
+    "Q456802": "Elena Zuasti | actriz uruguaya | 1935-2011",
+    "Q96312595": "estación de Zuasti | antigua estación de ferrocarril",
+    "Q101606840": "Bus de Zuasti"
+   }
+  },
+  "Camino de Santiago": {
+   "category": "place",
+   "streets": [
+    "Camino Francés"
+   ],
+   "candidates": {
+    "Q321": "Vía Láctea | galaxia espiral barrada en la que se encuentra el Sistema Solar",
+    "Q41150": "Camino de Santiago | peregrinación al sepulcro del apóstol Santiago el Mayor",
+    "Q475699": "ruta jacobea",
+    "Q829469": "Camino de Santiago de la Costa | ruta peregrina por España",
+    "Q125230931": "Camino de Santiago | obra escrita por Jesús García Marín",
+    "Q142110455": "Camino de Santiago | antigua subdelegación del departamento de La Victoria, Chile",
+    "Q106572394": "Camino de Santiago Francés en la provincia de León | ruta de peregrinación"
+   }
+  },
+  "Pedro": {
+   "category": "saint",
+   "streets": [
+    "Grupo San Pedro",
+    "Pasarela San Pedro",
+    "Puente de San Pedro"
+   ],
+   "candidates": {
+    "Q15897419": "Pedro | nombre masculino",
+    "Q33923": "Pedro | apóstol de Jesús y primer papa según la tradición católica | 0-65",
+    "Q179773": "Pedro Rodríguez Ledesma | futbolista español | 1987-?",
+    "Q30129022": "Pedro | apellido",
+    "Q11887052": "Pedro |  | ?-?",
+    "Q5599": "Pedro Pablo Rubens | pintor flamenco (1577-1640) | 1577-1640",
+    "Q108555088": "Pedro | obispo de Zaragoza en 1112 | ?-?"
+   }
+  },
+  "Orden de la Santísima Trinidad": {
+   "category": "other",
+   "streets": [
+    "Parque Trinitarios"
+   ],
+   "candidates": {
+    "Q917518": "Orden de la Santísima Trinidad y de los Cautivos | Fundada tras la visión de Juan de Mata en 1193, aprobada por Inocencio III en 1198; expansión medieval, reformas del siglo XVI, supresión en la Revolución Francesa, renacimiento en el siglo XIX y renovación tras el Concilio Vaticano II.",
+    "Q1760770": "Orden de la Santísima Trinidad"
+   }
+  },
+  "Día Internacional de la Eliminación de la Violencia contra la Mujer": {
+   "category": "event",
+   "streets": [
+    "Paseo 25 de Noviembre"
+   ],
+   "candidates": {
+    "Q470642": "Día Internacional de la Eliminación de la Violencia contra la Mujer | conmemoración anual en memoria de las hermanas Mirabal para erradicar la violencia hacia las mujeres"
+   }
+  },
+  "Guilhem Anelier": {
+   "category": "person",
+   "streets": [
+    "Paseo Anelier"
+   ],
+   "candidates": {
+    "Q117197927": "Guilhem Anelier |  | 1150-1228",
+    "Q1219636": "Guilhem de Anelier |  | 1250-1291"
+   }
+  },
+  "Ernest Hemingway": {
+   "category": "person",
+   "streets": [
+    "Paseo Hemingway"
+   ],
+   "candidates": {
+    "Q23434": "Ernest Hemingway | escritor estadounidense | 1899-1961",
+    "Q125340809": "Ernest Hemingway | edición publicada en 1978 de la obra escrita por Mariano Hispano González",
+    "Q125340800": "Ernest Hemingway | obra escrita por Mariano Hispano González",
+    "Q125340846": "Ernest Hemingway | edición publicada en 1979 de la obra escrita por Mariano Hispano González",
+    "Q125340863": "Ernest Hemingway | edición publicada en 1983 de la obra escrita por Mariano Hispano González",
+    "Q47512787": "Ernest Hemingway",
+    "Q63863031": "Ernest Hemingway Collection (NAID 1156)"
+   }
+  },
+  "Mariano Arigita": {
+   "category": "person",
+   "streets": [
+    "Paseo Mariano Arigita"
+   ],
+   "candidates": {
+    "Q75943408": "Mariano Arigita Lasa | 7.IX.1864 - 15.VII.1916 | 1864-1916"
+   }
+  },
+  "Navascués": {
+   "category": "place",
+   "streets": [
+    "Plaza Almiradío de Navascués"
+   ],
+   "candidates": {
+    "Q47044634": "Navascués | apellido",
+    "Q776592": "Navascués | municipio de Navarra, España",
+    "Q12264627": "Navascués | concejo y villa española del municipio de Navascués",
+    "Q16617541": "Pedro Navascués | historiador de la arquitectura español | 1942-2022",
+    "Q120171351": "Navascués | capital del municipio homónimo de Navarra, España",
+    "Q108804418": "Navascués | estación meteorológica",
+    "Q66010692": "José María Navascués | Escultor español (1934-1979) | 1934-1979"
+   }
+  },
+  "Blanca de Navarra": {
+   "category": "person",
+   "streets": [
+    "Plaza Blanca de Navarra"
+   ],
+   "candidates": {
+    "Q233865": "Blanca I de Navarra | reina de Navarra y reina consorte de Sicilia | 1387-1441",
+    "Q235476": "Blanca de Évreux | reina consorte de Francia como la segunda esposa de Felipe VI | 1331-1398",
+    "Q261922": "Blanca de Navarra | infanta de Navarra y condesa consorte de Champaña (1199–1201) | 1177-1229",
+    "Q2269615": "Blanca de Champaña | Duquesa de Bretaña | 1226-1283",
+    "Q355208": "Blanca de Navarra | página de desambiguación de Wikimedia",
+    "Q28524780": "calle de Blanca de Navarra | calle de Madrid",
+    "Q111456969": "Blanca de Navarra de Biarno, Heiress of Caparroso |  | ?-?"
+   }
+  },
+  "Europa": {
+   "category": "place",
+   "streets": [
+    "Plaza de Europa"
+   ],
+   "candidates": {
+    "Q46": "Europa | continente terrestre situado en el noroeste de Eurasia",
+    "Q165170": "Europa | madre de Minos en la mitología griega",
+    "Q458": "Unión Europea | organización internacional política y económica de 27 países europeos",
+    "Q5412157": "Europe PubMed Central | base de datos de investigacion biomedica",
+    "Q3143": "Europa | satélite natural de Júpiter",
+    "Q666017": "Europa | película de 1991 dirigida por Lars von Trier",
+    "Q104554890": "Europa | nombre femenino"
+   }
+  },
+  "Euskera": {
+   "category": "other",
+   "streets": [
+    "Plaza del Euskera"
+   ],
+   "candidates": {
+    "Q8752": "euskera | lengua aislada no indoeuropea hablada en territorios de España y Francia",
+    "Q16635260": "Euskera | Revista de Euskaltzaindia",
+    "Q500522": "aquitano | lengua aislada, hablada en la antigua Aquitania",
+    "Q2719300": "euskera batúa | variedad normativa y estandarizada del euskera, creada a partir de 1968 por la Real Academia de la Lengua Vasca para unificar el idioma sobre la base del dialecto central y facilitar su uso",
+    "Q2746856": "dialecto suletino del euskera | variedad hablada históricamente en la región de Sola (Soule, Zuberoa) al noreste del País Vasco continental, en el departamento francés de Pirineos Atlánticos. Es el único dialecto del euskera que se conserva íntegramente en territorio francés",
+    "Q3055568": "dialecto labortano del euskera | variedad histórica del euskera hablada en el territorio de Labort y zonas limítrofes de Navarra. Tradicionalmente se incluye dentro del dialecto navarro-labortano",
+    "Q3125314": "dialecto alto navarro del euskera | variedad histórica del euskera hablada en la zona central y septentrional de Navarra. Tradicionalmente se dividía en dos subvariedades: el alto navarro meridional y el alto navarro septentrional"
+   }
+  },
+  "Félix Huarte": {
+   "category": "person",
+   "streets": [
+    "Plaza Félix Huarte"
+   ],
+   "candidates": {
+    "Q5872294": "Félix Huarte Goñi | empresario y político español | 1896-1971"
+   }
+  },
+  "Reino de Navarra": {
+   "category": "place",
+   "streets": [
+    "Plaza Jardines del Reino de Navarra"
+   ],
+   "candidates": {
+    "Q200262": "Reino de Navarra | antiguo reino del sur de Europa al norte y sur de los Pirineos occidentales continuador del reino de Pamplona (1162-1512)",
+    "Q111628725": "Reino de Navarra | reino incorporado a la corona de Castilla en 1512-1841 de Alta Navarra y que oficialmente desapareció como reino en 1841 para adquirir el carácter de provincia tras la ley pacionada",
+    "Q63021609": "Reino de Navarra Ultrapuertos | (1512-1620)  reino vasallo de Francia desde 1512"
+   }
+  },
+  "José Miguel de Barandiarán": {
+   "category": "person",
+   "streets": [
+    "Plaza José Miguel de Barandiarán"
+   ],
+   "candidates": {
+    "Q556696": "José Miguel de Barandiarán | sacerdote, antropólogo, etnólogo y arqueólogo vasco (1889-1991) | 1889-1991"
+   }
+  },
+  "Juan XXIII": {
+   "category": "person",
+   "streets": [
+    "Plaza de Juan XXIII"
+   ],
+   "candidates": {
+    "Q23873": "Juan XXIII | 261.ᵉʳ papa de la Iglesia católica | 1881-1963",
+    "Q141509899": "Juan XXIII | barrio del municipio de Posoltega, departamento de Chinandega, Nicaragua",
+    "Q6301162": "Juan XXIII | barrio de Bogotá ubicado en la localidad de Chapinero, Colombia",
+    "Q294599": "Juan XXIII | Antipapa de la Iglesia Católica | 1370-1419",
+    "Q5952905": "Juan XXIII | barrio de Alicante",
+    "Q106231065": "JUAN XXIII | Sitio arqueológico en Provincia de Córdoba, Argentina",
+    "Q5842957": "Parada Juan XXIII | estación de tren de la Línea Roca en Gran Buenos Aires"
+   }
+  },
+  "Orden de Malta": {
+   "category": "other",
+   "streets": [
+    "Plaza de La Orden de Malta"
+   ],
+   "candidates": {
+    "Q187549": "Orden de San Juan de Jerusalén | orden religiosa militar católica (1099–1799)",
+    "Q190353": "Orden de Malta | orden hospitalaria católica re-fundada hacia 1800, sucesora de la orden de San Juan de Jerusalén",
+    "Q3355522": "Malta hospitalaria",
+    "Q362607": "Orden de Malta | página de desambiguación de Wikimedia"
+   }
+  },
+  "Pío Baroja": {
+   "category": "person",
+   "streets": [
+    "Plaza de Pío Baroja"
+   ],
+   "candidates": {
+    "Q220980": "Pío Baroja | escritor español | 1872-1956",
+    "Q4281344": "Estación de Pío Baroja | estación del tranvía de Bilbao",
+    "Q27657356": "Pío Baroja | cuadro de Juan de Echevarría",
+    "Q29566893": "Pío Baroja | estatua en Madrid",
+    "Q141747140": "Pío Baroja | grabado de Ricardo Baroja, en el Museo de Bellas Artes de Córdoba (España)",
+    "Q57667273": "Pio Baroja",
+    "Q125938123": "Pío Baroja. Desde la última vuelta del camino | edición publicada en 1994 de la obra escrita por Antonio Guirau"
+   }
+  },
+  "Pompeyo": {
+   "category": "person",
+   "streets": [
+    "Plaza Pompeyo"
+   ],
+   "candidates": {
+    "Q66124350": "Pompeyo | nombre masculino",
+    "Q125414": "Pompeyo | estadista y general romano | -105--47",
+    "Q10282": "Pamplona | municipio y capital de la Comunidad Foral de Navarra y capital del histórico Reino de Navarra",
+    "Q32979356": "Pompeius | nomen de la Antigua Roma",
+    "Q55832253": "Pompeya | vástago de Pompeyo y Julia | -53--53",
+    "Q960953": "Pompeyo | cónsul romano en 500 | 450-532",
+    "Q16297538": "Pompeyo Audivert | actor, director teatral y dramaturgo argentino | 1959-?"
+   }
+  },
+  "Carlos de Viana": {
+   "category": "person",
+   "streets": [
+    "Plaza Príncipe de Viana"
+   ],
+   "candidates": {
+    "Q470641": "Carlos de Viana | primer príncipe de Viana | 1421-1461"
+   }
+  },
+  "Puente la Reina": {
+   "category": "place",
+   "streets": [
+    "Plaza Puente la Reina"
+   ],
+   "candidates": {
+    "Q372556": "Puente la Reina | municipio de Navarra, España",
+    "Q984505": "Puente la Reina de Jaca | municipio de la provincia de Huesca, España",
+    "Q24012382": "Puente la Reina | capital del municipio homónimo de Navarra, España",
+    "Q108804424": "Puente la Reina | estación meteorológica",
+    "Q12258204": "puente románico de Puente la Reina | edificios del Camino de Santiago en Puente la Reina",
+    "Q22827797": "Puente la Reina de Jaca | localidad española capital del municipio homónimo",
+    "Q125907036": "Puente La Reina confluencia de rutas jacobeas | obra escrita por José María Jimeno Jurío"
+   }
+  },
+  "Salesianos": {
+   "category": "other",
+   "streets": [
+    "Plaza Salesianos"
+   ],
+   "candidates": {
+    "Q223659": "Salesianos de Don Bosco | congregación religiosa católica",
+    "Q107228253": "salesiano | religioso católico miembro de la Sociedad de San Francisco de Sales",
+    "Q119862605": "Avenida Salesianos",
+    "Q6117236": "Salesianos Alameda | colegio en Santiago de Chile",
+    "Q109602959": "Inspectoría salesiana Sagrado Corazón de Jesús",
+    "Q109603183": "Inspectoría salesiana de Chile",
+    "Q121770090": "Centro Educativo Salesianos Talca | escuela en Talca, Chile"
+   }
+  },
+  "Arcángel Rafael": {
+   "category": "saint",
+   "streets": [
+    "Plaza San Rafael"
+   ],
+   "candidates": {
+    "Q56951": "arcángel Rafael | arcángel de las religiones judía, cristiana y musulmana",
+    "Q1245155": "Arcángel Rafael (Supernatural)",
+    "Q5703292": "Arcángel Rafael y Tobías | cuadro de Tiziano"
+   }
+  },
+  "Ana": {
+   "category": "saint",
+   "streets": [
+    "Plaza Santa Ana"
+   ],
+   "candidates": {
+    "Q482671": "Ana | nombre femenino",
+    "Q27103175": "Ana | apellido",
+    "Q577": "año | tiempo que tarda la Tierra en completar una órbita alrededor del Sol",
+    "Q164294": "Ana | según la tradición cristiana e islámica, madre de la virgen María | -54-12",
+    "Q7318358": "artículo de revisión | artículo que resume el estado actual de la literatura sobre cierto tema",
+    "Q204284": "All Nippon Airways | aerolínea japonésa",
+    "Q185390": "anticuerpo antinuclear | autoanticuerpo que tiene como blanco el contenido del núcleo celular"
+   }
+  },
+  "Cecilia de Roma": {
+   "category": "saint",
+   "streets": [
+    "Plaza Santa Cecilia"
+   ],
+   "candidates": {
+    "Q80513": "Cecilia de Roma | santa cristiana y patrona de la música | 200-230"
+   }
+  },
+  "Teresa de Jesús": {
+   "category": "saint",
+   "streets": [
+    "Plaza Santa Teresa de Jesús"
+   ],
+   "candidates": {
+    "Q174880": "Teresa de Jesús | religiosa castellana, santa y doctora de la Iglesia | 1515-1582",
+    "Q55984390": "Teresa de Jesús | nombre femenino",
+    "Q5690284": "Teresa de Jesús | serie de televisión de 1984 dirigida por Josefina Molina",
+    "Q63187330": "Teresa de Ahumada | 1566 – 1610. Monja carmelita descalza (OCD), sobrina de santa Teresa de Jesús | 1566-1610",
+    "Q113884647": "Brianda de Acuña Vela | monja y escritora española (1576-1630) | 1576-1630",
+    "Q9357389": "Teresa de Jesús | página de desambiguación de Wikimedia",
+    "Q125956695": "Teresa de Jesús | obra escrita por Tomás Álvarez Fernández"
+   }
+  },
+  "Santiago el Mayor": {
+   "category": "saint",
+   "streets": [
+    "Plaza de Santiago"
+   ],
+   "candidates": {
+    "Q43999": "Santiago el Mayor | apóstol de Jesús | 1-44",
+    "Q6121274": "Santiago el Mayor | cuadro de El Greco",
+    "Q3947178": "Santiago el Mayor | cuadro de Carlo Crivelli",
+    "Q104622918": "Santiago el Mayor",
+    "Q59712020": "Santiago el Mayor | cuadro de José de Ribera (El Prado P001082)",
+    "Q27697255": "Santiago el Mayor | cuadro de Maestro de la Visitación de Palencia",
+    "Q27700281": "Santiago el Mayor | cuadro de José de Ribera"
+   }
+  },
+  "Virgen de la Esperanza": {
+   "category": "saint",
+   "streets": [
+    "Plaza de la Virgen de la O"
+   ],
+   "candidates": {
+    "Q3558021": "Virgen de la Esperanza | advocación mariana",
+    "Q5175110": "Virgen de la Esperanza Macarena | virgen del barrio de la Macarena (Sevilla)",
+    "Q111729248": "Santa María de la Esperanza y del Consuelo | Titular de la Hermandad de Cristo Resucitado (Zaragoza)",
+    "Q112959136": "Virgen de la Esperanza",
+    "Q125315365": "Virgen de la Esperanza con ángeles músicos | cuadro de Juan Sariñena"
+   }
+  },
+  "Yamaguchi": {
+   "category": "place",
+   "streets": [
+    "Plaza Yamaguchi"
+   ],
+   "candidates": {
+    "Q207876": "Yamaguchi | ciudad de Japón, capital de la prefectura de Yamaguchi",
+    "Q127264": "prefectura de Yamaguchi | prefectura de Japón",
+    "Q17041572": "Yamaguchi | apellido japonés (山口)",
+    "Q42037956": "Yamaguchi | apellido",
+    "Q2473202": "(15841) Yamaguchi | asteroide",
+    "Q3075436": "Yamaguchi",
+    "Q355173": "Yamaguchi Kappei | seiyū japonés | 1965-?"
+   }
+  },
+  "José de Nazaret": {
+   "category": "saint",
+   "streets": [
+    "Plazuela de San José"
+   ],
+   "candidates": {
+    "Q128267": "José de Nazaret | esposo de María y padre putativo de Jesús, según la tradición cristiana",
+    "Q125629864": "José de Nazaret, el último de los patriarcas | obra escrita por Maria Coll i Calvo",
+    "Q125629872": "José de Nazaret, el último de los patriarcas | edición publicada en 1997 de la obra escrita por Maria Coll i Calvo"
+   }
+  },
+  "Tomás de Zumalacárregui": {
+   "category": "person",
+   "streets": [
+    "Portal de Zumalacarregui"
+   ],
+   "candidates": {
+    "Q717519": "Tomás de Zumalacárregui | militar vasco y oficial del Ejército carlista del Norte en la primera guerra Carlista | 1788-1835"
+   }
+  },
+  "Oblatas del Santísimo Redentor": {
+   "category": "other",
+   "streets": [
+    "Puente de Las Oblatas"
+   ],
+   "candidates": {
+    "Q3977300": "Oblatas del Santísimo Redentor | congregación religiosa católica"
+   }
+  },
+  "Catalina de Foix": {
+   "category": "person",
+   "streets": [
+    "Ronda de la Reina Catalina de Foix"
+   ],
+   "candidates": {
+    "Q236896": "Catalina I de Navarra | Reina de Navarra (1483-1517) | 1470-1517",
+    "Q948993": "Catalina de Foix | infanta del reino de Navarra | 1460-1490",
+    "Q134521884": "CPEIP Zizur Catalina de Foix | centro educativo en Zizur Mayor (España)"
+   }
+  },
+  "Ave María": {
+   "category": "other",
+   "streets": [
+    "Travesía Ave María"
+   ],
+   "candidates": {
+    "Q42203": "avemaría | oración de la Iglesia Católica y otras iglesias de la tradición latina occidental",
+    "Q790314": "Ave María | ciudad universitaria",
+    "Q790310": "Ave María | composición de Charles Gounod",
+    "Q108985685": "Ave Maria",
+    "Q22075050": "Ave María",
+    "Q1331995": "El tercer canto de Ellen | canción de Franz Schubert de 1825",
+    "Q1749845": "Ave Maria"
+   }
+  },
+  "Espronceda": {
+   "category": "place",
+   "streets": [
+    "Travesía Espronceda"
+   ],
+   "candidates": {
+    "Q209077": "José de Espronceda | poeta y periodista español | 1808-1842",
+    "Q37039566": "Espronceda | apellido",
+    "Q1922560": "Espronceda | municipio de Navarra, España",
+    "Q100154407": "Espronceda | película de 1945",
+    "Q55279234": "Espronceda | barrio de Sabadell",
+    "Q24012458": "Espronceda",
+    "Q105713145": "Espronceda"
+   }
+  }
+ }
+}

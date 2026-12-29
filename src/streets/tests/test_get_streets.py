@@ -1,4 +1,4 @@
-from pipeline.step1_get_streets import group_streets
+from pipeline.get_streets import group_streets
 
 
 def way(name, lon):
