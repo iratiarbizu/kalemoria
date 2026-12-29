@@ -1,0 +1,64 @@
+services:
+  # ---------- Public: reachable from the browser ----------
+  web:
+    build: ./web
+    ports:
+      - "8080:80"
+
+  gateway:
+    build: ./gateway
+    init: true # lets Docker stop Node.js immediately
+    ports:
+      - "3000:3000"
+    environment:
+      WEB_ORIGIN: http://localhost:8080
+      STREETS_URL: http://streets:8000
+      ASSISTANT_URL: http://assistant:8000
+      COMMUNITY_URL: http://community:3000
+    depends_on: [streets, assistant, community]
+
+  # ---------- Private: no ports, only reachable inside Docker ----------
+  streets:
+    build: ./streets
+    environment:
+      DATABASE_URL: postgresql://kalemoria:${POSTGRES_PASSWORD:-kalemoria}@postgres:5432/kalemoria
+    depends_on: [postgres]
+
+  assistant:
+    build: ./assistant
+    environment:
+      QDRANT_URL: http://qdrant:6333
+    depends_on: [qdrant]
+
+  community:
+    build: ./community
+    init: true
+    environment:
+      MONGO_URL: mongodb://mongo:27017/kalemoria
+    depends_on: [mongo]
+
+  # ---------- Data stores: one for each service ----------
+  postgres:
+    build: ./postgres
+    environment:
+      POSTGRES_USER: kalemoria
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-kalemoria}
+      POSTGRES_DB: kalemoria
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+
+  mongo:
+    image: mongo:8
+    volumes:
+      - mongo_data:/data/db
+
+  qdrant:
+    image: qdrant/qdrant:v1.19.0
+    volumes:
+      - qdrant_data:/qdrant/storage
+
+# Volumes keep the data when the containers stop.
+volumes:
+  postgres_data:
+  mongo_data:
+  qdrant_data:

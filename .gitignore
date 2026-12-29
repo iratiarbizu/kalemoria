@@ -1,0 +1,14 @@
+# Secrets
+.env
+
+# Generated folders
+node_modules/
+dist/
+.venv/
+__pycache__/
+
+# macOS
+.DS_Store
+
+# Personal notes, not part of the submission
+defence_notes.md

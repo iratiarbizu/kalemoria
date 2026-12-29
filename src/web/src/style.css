@@ -1,0 +1,55 @@
+:root {
+  --red: #c8102e;
+  --dark-green: #14514e;
+  --cream: #f3eee6;
+  --text: #1a1d21;
+}
+
+body {
+  margin: 0;
+  font-family: Calibri, system-ui, sans-serif;
+  color: var(--text);
+}
+
+main {
+  max-width: 32rem;
+  margin: 3rem auto;
+  padding: 0 1rem;
+}
+
+h1 {
+  margin: 0;
+  font: 400 3rem Cambria, Georgia, serif;
+  color: var(--dark-green);
+}
+
+/* Looks like a street sign of Pamplona. */
+.sign {
+  display: inline-block;
+  padding: 0.6rem 1.2rem;
+  border-radius: 8px;
+  outline: 2px solid white;
+  outline-offset: -5px;
+  background: var(--red);
+  color: white;
+  font-size: 1rem;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+}
+
+ul {
+  padding: 0;
+  list-style: none;
+}
+
+li {
+  margin: 0.5rem 0;
+  padding: 0.8rem 1rem;
+  border-left: 6px solid var(--red);
+  border-radius: 6px;
+  background: var(--cream);
+}
+
+li.ok {
+  border-color: var(--dark-green);
+}
