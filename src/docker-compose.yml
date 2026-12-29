@@ -22,7 +22,11 @@ services:
     build: ./streets
     environment:
       DATABASE_URL: postgresql://kalemoria:${POSTGRES_PASSWORD:-kalemoria}@postgres:5432/kalemoria
-    depends_on: [postgres]
+    volumes:
+      - ./streets/data:/app/data # downloads made inside the container reach the repository
+    depends_on:
+      postgres:
+        condition: service_healthy # the service loads its data when it starts
 
   assistant:
     build: ./assistant
@@ -44,6 +48,10 @@ services:
       POSTGRES_USER: kalemoria
       POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-kalemoria}
       POSTGRES_DB: kalemoria
+    healthcheck:
+      test: pg_isready -h localhost -U kalemoria
+      interval: 2s
+      retries: 30
     volumes:
       - postgres_data:/var/lib/postgresql/data
 

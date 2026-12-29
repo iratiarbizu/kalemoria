@@ -1,3 +1,5 @@
 fastapi==0.170.2
 uvicorn==0.58.0
 psycopg[binary]==3.3.11
+pyshp==3.2.0
+pytest==9.2.0
