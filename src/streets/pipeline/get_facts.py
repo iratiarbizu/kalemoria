@@ -1,6 +1,6 @@
 """Pipeline, fourth script: get the facts of each honouree from Wikidata and Wikipedia.
 
-Wikidata gives the data (dates, gender, occupations) and Wikipedia the text for the bios.
+Wikidata gives the data (dates, gender, occupations, photo) and Wikipedia the text for the bios.
 """
 
 import json
@@ -37,6 +37,12 @@ SELECT ?item (SAMPLE(?es) AS ?label) (SAMPLE(?mul) AS ?label_mul) (SAMPLE(?en) A
   OPTIONAL { ?article schema:about ?item; schema:isPartOf <https://es.wikipedia.org/> }
 } GROUP BY ?item"""
 
+PHOTOS_QUERY = """
+SELECT ?item (SAMPLE(?image) AS ?photo) WHERE {
+  VALUES ?item { %s }
+  ?item wdt:P18 ?image
+} GROUP BY ?item"""
+
 
 def in_groups(items, size):
     return [items[start : start + size] for start in range(0, len(items), size)]
@@ -60,6 +66,14 @@ def get_wikidata_facts(qids):
             "wikipedia": row.get("wikipedia"),
         }
     return facts
+
+
+def get_photos(qids):
+    """Return the address of a photo in Wikimedia Commons for the entities that have one."""
+    rows = ask_wikidata(PHOTOS_QUERY % " ".join(f"wd:{qid}" for qid in qids))
+    return {
+        row["item"].split("/")[-1]: row["photo"].replace("http://", "https://") for row in rows
+    }
 
 
 def ask_wikipedia(titles):
@@ -102,6 +116,14 @@ if __name__ == "__main__":
         facts.update(get_wikidata_facts(group))
         save(facts)
         print(f"Wikidata facts: {len(facts)} of {len(qids)}")
+
+    # An entity without a photo is saved with null, so that we do not ask for it again.
+    for group in in_groups([qid for qid in qids if "photo" not in facts[qid]], ITEMS_PER_QUERY):
+        photos = get_photos(group)
+        for qid in group:
+            facts[qid]["photo"] = photos.get(qid)
+        save(facts)
+    print(f"Photos: {sum(bool(each['photo']) for each in facts.values())} of {len(facts)}")
 
     # Only the articles that we do not have yet, so no request is repeated.
     missing = {

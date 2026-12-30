@@ -28,6 +28,7 @@ CREATE TABLE honoree (
     death        integer,
     occupations  text[] NOT NULL,
     bio          text NOT NULL,
+    photo        text, -- address in Wikimedia Commons, empty when there is none
     sources      jsonb NOT NULL
 );
 
@@ -38,6 +39,7 @@ CREATE TABLE place (
     wikidata_qid text NOT NULL UNIQUE,
     name         text NOT NULL,
     bio          text NOT NULL,
+    photo        text, -- address in Wikimedia Commons, empty when there is none
     sources      jsonb NOT NULL
 );
 

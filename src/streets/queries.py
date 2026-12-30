@@ -35,11 +35,11 @@ STREET = """
 
 HONOREE = """
     SELECT id, wikidata_qid AS qid, name, gender, birth AS born, death AS died,
-           occupations, bio, sources
+           occupations, bio, photo, sources
     FROM honoree WHERE id = %(id)s
 """
 
-PLACE = "SELECT id, wikidata_qid AS qid, name, bio, sources FROM place WHERE id = %(id)s"
+PLACE = "SELECT id, wikidata_qid AS qid, name, bio, photo, sources FROM place WHERE id = %(id)s"
 
 STREETS_OF_HONOREE = "SELECT id, name FROM street WHERE honoree_id = %(id)s ORDER BY name"
 

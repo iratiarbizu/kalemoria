@@ -3,15 +3,51 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="The story behind the street names of Pamplona / Iruña" />
     <title>Kalemoria</title>
+    <link rel="icon" href="/logo.svg" />
     <script type="module" src="/src/main.ts"></script>
   </head>
   <body>
-    <main>
-      <h1><strong>kale</strong>moria</h1>
-      <p>What's in a street name?</p>
-      <h2 class="sign">System status</h2>
-      <ul id="services"></ul>
+    <header>
+      <a class="logo" href="/map">
+        <img src="/logo.svg" alt="" />
+        <span><strong>kale</strong>moria</span>
+      </a>
+      <nav>
+        <a href="/map">Map</a>
+        <a href="/stats">Stats</a>
+      </nav>
+    </header>
+
+    <!-- The app is one page: main.ts shows one of these two screens and hides the other. -->
+    <main id="map-screen">
+      <form id="filters">
+        <fieldset id="categories">
+          <legend>Category</legend>
+        </fieldset>
+
+        <fieldset id="person-filters">
+          <legend>Only for people</legend>
+          <div class="genders">
+            <label><input type="radio" name="gender" value="" checked /> All</label>
+            <label><input type="radio" name="gender" value="female" /> Women</label>
+            <label><input type="radio" name="gender" value="male" /> Men</label>
+          </div>
+          <p>Alive between <output id="era"></output></p>
+          <label>From <input type="range" name="fromYear" /></label>
+          <label>To <input type="range" name="toYear" /></label>
+        </fieldset>
+
+        <button type="reset">Clear filters</button>
+        <p id="street-count" role="status"></p>
+        <p class="note">Pale streets have no story yet.</p>
+      </form>
+
+      <div id="map"></div>
+      <aside id="detail" aria-live="polite"></aside>
     </main>
+
+    <main id="stats-screen" hidden></main>
   </body>
 </html>

@@ -1,55 +1,314 @@
 :root {
   --red: #c8102e;
   --dark-green: #14514e;
+  --mid-green: #1f6e6a;
   --cream: #f3eee6;
   --text: #1a1d21;
+  --map-background: #e4e9e7;
+  --muted: #565d63;
+  --serif: Cambria, Georgia, serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+/* Without this, "display: grid" would win over the attribute "hidden". */
+[hidden] {
+  display: none !important;
 }
 
 body {
+  display: flex;
+  flex-direction: column;
+  height: 100dvh;
   margin: 0;
-  font-family: Calibri, system-ui, sans-serif;
+  font: 1rem/1.45 Calibri, system-ui, sans-serif;
   color: var(--text);
 }
 
-main {
-  max-width: 32rem;
-  margin: 3rem auto;
-  padding: 0 1rem;
-}
-
-h1 {
+h1,
+h2,
+h3 {
   margin: 0;
-  font: 400 3rem Cambria, Georgia, serif;
+  line-height: 1.2;
+  font-family: var(--serif);
   color: var(--dark-green);
 }
 
+p {
+  margin: 0.4rem 0;
+}
+
+a {
+  color: var(--mid-green);
+}
+
+:focus-visible {
+  outline: 3px solid var(--mid-green);
+  outline-offset: 2px;
+}
+
+.note {
+  font-size: 0.875rem;
+  color: var(--muted);
+}
+
+/* ---------- Header ---------- */
+header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.6rem 1.25rem;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  font: 1.6rem/1 var(--serif);
+  color: var(--dark-green);
+  text-decoration: none;
+}
+
+.logo img {
+  height: 2.2rem;
+}
+
+nav a {
+  margin-left: 1.25rem;
+  padding: 0.3rem 0;
+  color: var(--text);
+  text-decoration: none;
+}
+
+nav a[aria-current='page'] {
+  border-bottom: 3px solid var(--red);
+}
+
+/* ---------- Map screen: filters, map and detail ---------- */
+#map-screen {
+  flex: 1;
+  display: grid;
+  grid-template-columns: 14rem 1fr 21rem;
+  min-height: 0; /* lets the columns scroll instead of growing */
+}
+
+#map {
+  background: var(--map-background);
+}
+
+#filters,
+#detail {
+  overflow-y: auto;
+  padding: 1.25rem;
+}
+
+#filters {
+  background: var(--cream);
+}
+
+fieldset {
+  min-width: 0;
+  margin: 0 0 1.25rem;
+  padding: 0;
+  border: 0;
+}
+
+fieldset:disabled {
+  opacity: 0.45;
+}
+
+legend {
+  margin-bottom: 0.3rem;
+  padding: 0;
+  font-weight: 700;
+}
+
+#categories label {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.2rem 0;
+}
+
+.swatch {
+  width: 1.4rem;
+  height: 0.35rem;
+  border-radius: 1rem;
+}
+
+.genders {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 0.8rem;
+}
+
+input {
+  margin: 0;
+  accent-color: var(--red);
+}
+
+input[type='radio'] {
+  vertical-align: -0.1em;
+}
+
+input[type='range'] {
+  display: block;
+  width: 100%;
+  margin: 0.2rem 0 0.6rem;
+}
+
+button {
+  width: 100%;
+  padding: 0.5rem;
+  border: 1px solid var(--dark-green);
+  border-radius: 6px;
+  background: white;
+  color: var(--dark-green);
+  font: inherit;
+  cursor: pointer;
+}
+
+.maplibregl-popup-content {
+  font: 0.9rem Calibri, system-ui, sans-serif;
+}
+
+/* ---------- Detail panel ---------- */
+#detail h1 {
+  font-size: 1.6rem;
+}
+
 /* Looks like a street sign of Pamplona. */
-.sign {
-  display: inline-block;
-  padding: 0.6rem 1.2rem;
+#detail .sign {
+  padding: 0.9rem 1rem;
   border-radius: 8px;
   outline: 2px solid white;
   outline-offset: -5px;
   background: var(--red);
   color: white;
-  font-size: 1rem;
-  letter-spacing: 0.15em;
+  font: 700 1.05rem/1.3 Calibri, system-ui, sans-serif;
+  letter-spacing: 0.1em;
+  text-align: center;
   text-transform: uppercase;
 }
 
-ul {
+.sign span {
+  display: block;
+  font-size: 0.8rem;
+  font-weight: 400;
+}
+
+.story-heading {
+  display: flex;
+  gap: 1rem;
+  margin: 1rem 0;
+}
+
+.story-heading img {
+  width: 7rem;
+  max-height: 10rem;
+  border-radius: 6px;
+  background: var(--cream);
+  object-fit: cover;
+  object-position: top;
+}
+
+.story-heading h2 {
+  font-size: 1.25rem;
+}
+
+.sources a {
+  margin-right: 0.5rem;
+}
+
+/* ---------- Stats screen ---------- */
+#stats-screen {
+  width: 100%;
+  max-width: 62rem;
+  margin: 0 auto;
+  padding: 1.5rem 1.25rem 3rem;
+}
+
+#stats-screen h2 {
+  margin-top: 2.5rem;
+}
+
+.bar-row {
+  display: grid;
+  grid-template-columns: 4rem 1fr;
+  align-items: center;
+  margin: 0.5rem 0;
+}
+
+.track {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding-right: 3rem; /* room for the number after the longest bar */
+}
+
+.bar {
+  height: 1.5rem;
+  border-radius: 0 4px 4px 0;
+}
+
+.bar.women {
+  background: var(--red);
+}
+
+.bar.men {
+  background: var(--dark-green);
+}
+
+.districts {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(11rem, 1fr));
+  gap: 0.6rem;
+  margin: 1rem 0;
   padding: 0;
   list-style: none;
 }
 
-li {
-  margin: 0.5rem 0;
-  padding: 0.8rem 1rem;
-  border-left: 6px solid var(--red);
+.districts li {
+  display: flex;
+  flex-direction: column;
+  padding: 0.9rem;
   border-radius: 6px;
-  background: var(--cream);
 }
 
-li.ok {
-  border-color: var(--dark-green);
+.districts h3 {
+  flex: 1;
+  font: 1rem/1.3 Calibri, system-ui, sans-serif;
+  color: inherit;
+}
+
+.districts strong {
+  margin-top: 0.5rem;
+  font-size: 1.6rem;
+  line-height: 1.2;
+}
+
+.districts .dark {
+  color: white;
+}
+
+/* ---------- Phones: one column, with the map first ---------- */
+@media (max-width: 800px) {
+  body {
+    height: auto;
+  }
+
+  #map-screen {
+    display: flex;
+    flex-direction: column;
+  }
+
+  #map {
+    height: 55dvh;
+  }
+
+  #filters {
+    order: 1;
+  }
 }

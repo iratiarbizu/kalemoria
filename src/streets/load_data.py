@@ -25,12 +25,13 @@ INSERT_STREET = """
 """
 
 INSERT_HONOREE = """
-    INSERT INTO honoree (id, wikidata_qid, name, gender, birth, death, occupations, bio, sources)
-    VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s)
+    INSERT INTO honoree (id, wikidata_qid, name, gender, birth, death, occupations, bio, photo,
+                         sources)
+    VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s)
 """
 
 INSERT_PLACE = """
-    INSERT INTO place (id, wikidata_qid, name, bio, sources) VALUES (%s, %s, %s, %s, %s)
+    INSERT INTO place (id, wikidata_qid, name, bio, photo, sources) VALUES (%s, %s, %s, %s, %s, %s)
 """
 
 # OpenStreetMap gives every street that touches Pamplona, even if most of it is in the
@@ -86,6 +87,7 @@ def read_honorees():
             honoree["died"],
             honoree["occupations"],
             honoree["bio"],
+            honoree["photo"],
             json.dumps(honoree["sources"]),
         )
         for honoree in read_json("stories.json")["honorees"]
@@ -94,7 +96,14 @@ def read_honorees():
 
 def read_places():
     return [
-        (to_id(place["qid"]), place["qid"], place["name"], place["bio"], json.dumps(place["sources"]))
+        (
+            to_id(place["qid"]),
+            place["qid"],
+            place["name"],
+            place["bio"],
+            place["photo"],
+            json.dumps(place["sources"]),
+        )
         for place in read_json("stories.json")["places"]
     ]
 

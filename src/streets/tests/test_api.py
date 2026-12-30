@@ -52,6 +52,7 @@ def test_street_with_its_honouree():
     assert street["name"] == "Paseo Sarasate"
     assert street["honoree"]["qid"] == "Q204503"
     assert street["honoree"]["sources"]
+    assert street["honoree"]["photo"].startswith("https://commons.wikimedia.org/")
     assert street["place"] is None
 
 

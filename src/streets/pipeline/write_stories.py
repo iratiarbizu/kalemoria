@@ -29,7 +29,13 @@ def make_place(qid, facts, bio):
     sources = [{"name": "Wikidata", "url": f"https://www.wikidata.org/wiki/{qid}"}]
     if facts["wikipedia"]:
         sources.append({"name": "Wikipedia", "url": facts["wikipedia"]})
-    return {"qid": qid, "name": facts["name"], "bio": bio, "sources": sources}
+    return {
+        "qid": qid,
+        "name": facts["name"],
+        "bio": bio,
+        "photo": facts["photo"],
+        "sources": sources,
+    }
 
 
 def make_honoree(qid, facts, bio):
