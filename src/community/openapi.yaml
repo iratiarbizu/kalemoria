@@ -1,0 +1,17 @@
+openapi: 3.1.0
+info:
+  title: Kalemoria - Community service
+  version: 1.0.0
+  description: Private service. The browser reaches it through the gateway, under /api.
+paths:
+  /health:
+    get:
+      summary: Check that the service can reach MongoDB
+      responses:
+        "200":
+          description: The service works
+          content:
+            application/json:
+              example: { status: ok, dataStore: MongoDB }
+        "500":
+          description: MongoDB does not answer

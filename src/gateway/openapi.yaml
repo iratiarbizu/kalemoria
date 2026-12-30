@@ -1,0 +1,129 @@
+openapi: 3.1.0
+info:
+  title: Kalemoria API
+  version: 1.0.0
+  description: >
+    The stories behind the street names of Pamplona / Iruña.
+    To try a request, open it, press "Try it out" and then "Execute".
+
+paths:
+  /api/health:
+    get:
+      tags: [System]
+      summary: State of every service
+      responses:
+        "200":
+          description: One entry for each service, "ok" or "down"
+
+  /api/streets:
+    get:
+      tags: [Streets and people]
+      summary: Streets for the map, in GeoJSON
+      description: All the filters are optional and can be combined.
+      parameters:
+        - name: category
+          in: query
+          description: Can be repeated to ask for several categories
+          schema:
+            type: array
+            items:
+              type: string
+              enum: [person, saint, place, event, other]
+        - name: gender
+          in: query
+          description: Gender of the honouree, when Wikidata knows it
+          schema: { type: string, enum: [female, male] }
+        - name: fromYear
+          in: query
+          description: Only honourees who were alive in this year or later
+          schema: { type: integer }
+        - name: toYear
+          in: query
+          description: Only honourees who were alive in this year or before
+          schema: { type: integer }
+        - name: bbox
+          in: query
+          description: "Part of the map: west,south,east,north. For example -1.648,42.815,-1.643,42.818"
+          schema: { type: string }
+      responses:
+        "200":
+          description: A FeatureCollection with one feature for each street
+          content:
+            application/json:
+              example:
+                type: FeatureCollection
+                features:
+                  - type: Feature
+                    geometry:
+                      type: MultiLineString
+                      coordinates: [[[-1.6447, 42.8164], [-1.6461, 42.8161]]]
+                    properties:
+                      id: pam-0583
+                      name: Paseo Sarasate
+                      nameEu: Sarasate pasealekua
+                      category: person
+                      namedAfter: Pablo Sarasate
+                      gender: male
+                      born: 1844
+                      died: 1908
+        "422": { $ref: "#/components/responses/WrongRequest" }
+        "503": { $ref: "#/components/responses/ServiceDown" }
+
+  /api/streets/{id}:
+    get:
+      tags: [Streets and people]
+      summary: One street with its story and the sources
+      parameters:
+        - name: id
+          in: path
+          required: true
+          schema: { type: string }
+          example: pam-0583
+      responses:
+        "200":
+          description: >
+            The street. It has an honouree or a place, never both. Both are null when
+            we found no story.
+        "404": { $ref: "#/components/responses/NotFound" }
+        "503": { $ref: "#/components/responses/ServiceDown" }
+
+  /api/honorees/{id}:
+    get:
+      tags: [Streets and people]
+      summary: One person or saint, with all their streets
+      parameters:
+        - name: id
+          in: path
+          required: true
+          description: The number of the Wikidata id. Q204503 is 204503
+          schema: { type: integer }
+          example: 204503
+      responses:
+        "200":
+          description: The honouree
+        "404": { $ref: "#/components/responses/NotFound" }
+        "503": { $ref: "#/components/responses/ServiceDown" }
+
+  /api/stats:
+    get:
+      tags: [Streets and people]
+      summary: Streets, stories, women and men in each district
+      description: Women and men are counted only in the category "person", without saints.
+      parameters:
+        - name: groupBy
+          in: query
+          schema: { type: string, enum: [district], default: district }
+      responses:
+        "200":
+          description: A list with the 14 districts
+        "422": { $ref: "#/components/responses/WrongRequest" }
+        "503": { $ref: "#/components/responses/ServiceDown" }
+
+components:
+  responses:
+    WrongRequest:
+      description: One of the parameters is not valid
+    NotFound:
+      description: Nothing has that id
+    ServiceDown:
+      description: The private service does not answer

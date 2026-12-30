@@ -14,4 +14,9 @@ app.get('/health', async (request, response) => {
   response.json({ status: 'ok', dataStore: 'MongoDB' });
 });
 
+// Documentation of this service. FastAPI writes this file alone; in Express we write it.
+app.get('/openapi.yaml', (request, response) => {
+  response.sendFile('openapi.yaml', { root: import.meta.dirname });
+});
+
 app.listen(3000, () => console.log('Community service listening on port 3000'));

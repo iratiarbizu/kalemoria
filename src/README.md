@@ -27,9 +27,22 @@ Docker installs them from each `requirements.txt` (Python) and `package.json` (N
 
 ## 5. Test the API
 
-```
-curl http://localhost:3000/api/health
-```
+Open http://localhost:3000/docs. This page lists all the addresses of the API. To try one, open it, press "Try it out" and then "Execute".
+
+These examples also work directly in the browser:
+
+| Address | What it returns |
+|---|---|
+| http://localhost:3000/api/health | State of every service |
+| http://localhost:3000/api/streets/pam-0583 | Paseo Sarasate, with its story and sources |
+| http://localhost:3000/api/honorees/204503 | Pablo Sarasate, with all his streets |
+| http://localhost:3000/api/streets?category=person&gender=female | Streets named after women |
+| http://localhost:3000/api/streets?fromYear=1800&toYear=1900 | Honourees who were alive in the 19th century |
+| http://localhost:3000/api/stats?groupBy=district | Women and men in each district |
+
+`/api/streets` also accepts `bbox=west,south,east,north` to ask only for one part of the map. All the filters can be combined.
+
+Each service has an OpenAPI 3.1 description. FastAPI writes it for `streets` and `assistant` (`/openapi.json`). For `gateway` and `community` it is the file `openapi.yaml`.
 
 ## 6. Data
 Everything that the app needs is already in `streets/data/`, and the `streets` service copies it to PostgreSQL every time it starts. No download and no API key are needed.
@@ -66,6 +79,7 @@ An AI model (Claude) did three tasks: classify the names that a rule cannot solv
 ### Limitations
 - 487 of the 734 streets have a story. The others have a common name ("Calle Mayor"), or we did not find the right entity in Wikidata.
 - No link has been checked by a person yet, so the column `verified` is false in all the streets.
+- The era filter needs at least one date. 16 streets named after a person or saint have none, so they do not appear when it is used.
 - A few entries of OpenStreetMap are not real streets.
 
 ### Sources
@@ -78,7 +92,10 @@ An AI model (Claude) did three tasks: classify the names that a rule cannot solv
 
 ```
 docker compose exec streets python -m pytest
+docker compose exec gateway npm test
 ```
+
+The services must be running, because the tests of the API use the real data.
 
 ## 8. Environment variables
 None are required. To change the default database password before the first start, copy `.env.example` to `.env` and edit it.
